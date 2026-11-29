@@ -1,13 +1,6 @@
 {
     "games":  [
                   {
-                      "id":  "hollow_knight",
-                      "title":  "Hollow Knight",
-                      "icon":  "🪲",
-                      "url":  "games/hollow_knight.json",
-                      "updated_at":  "2026-11-29T05:00:00Z"
-                  },
-                  {
                       "id":  "elden_ring",
                       "title":  "Elden Ring",
                       "icon":  "💍",
@@ -22,11 +15,32 @@
                       "updated_at":  "2026-11-29T05:00:00Z"
                   },
                   {
-                      "id":  "resident_evil_requiem",
-                      "title":  "Resident Evil Requiem",
-                      "icon":  "🧟",
-                      "url":  "games/resident_evil_requiem.json",
+                      "id":  "gta_san_andreas",
+                      "title":  "GTA: San Andreas",
+                      "icon":  "🌴",
+                      "url":  "games/gta_san_andreas.json",
                       "updated_at":  "2026-11-29T19:40:00Z"
+                  },
+                  {
+                      "id":  "hollow_knight",
+                      "title":  "Hollow Knight",
+                      "icon":  "🪲",
+                      "url":  "games/hollow_knight.json",
+                      "updated_at":  "2026-11-29T05:00:00Z"
+                  },
+                  {
+                      "id":  "minecraft",
+                      "title":  "Minecraft",
+                      "icon":  "⛏️",
+                      "url":  "games/minecraft.json",
+                      "updated_at":  "2026-11-29T05:00:00Z"
+                  },
+                  {
+                      "id":  "ragnarok_latam",
+                      "title":  "Ragnarok Online LATAM",
+                      "icon":  "🛡️",
+                      "url":  "games/ragnarok_latam.json",
+                      "updated_at":  "2026-11-29T05:00:00Z"
                   },
                   {
                       "id":  "ready_or_not",
@@ -36,10 +50,10 @@
                       "updated_at":  "2026-11-29T05:00:00Z"
                   },
                   {
-                      "id":  "binding_of_isaac",
-                      "title":  "The Binding of Isaac: Rebirth",
-                      "icon":  "💧",
-                      "url":  "games/binding_of_isaac.json",
+                      "id":  "resident_evil_requiem",
+                      "title":  "Resident Evil Requiem",
+                      "icon":  "🧟",
+                      "url":  "games/resident_evil_requiem.json",
                       "updated_at":  "2026-11-29T19:40:00Z"
                   },
                   {
@@ -57,26 +71,12 @@
                       "updated_at":  "2026-11-29T19:40:00Z"
                   },
                   {
-                      "id":  "minecraft",
-                      "title":  "Minecraft",
-                      "icon":  "⛏️",
-                      "url":  "games/minecraft.json",
-                      "updated_at":  "2026-11-29T05:00:00Z"
-                  },
-                  {
-                      "id":  "ragnarok_latam",
-                      "title":  "Ragnarok Online LATAM",
-                      "icon":  "🛡️",
-                      "url":  "games/ragnarok_latam.json",
-                      "updated_at":  "2026-11-29T05:00:00Z"
-                  },
-                  {
-                      "id":  "gta_san_andreas",
-                      "title":  "GTA: San Andreas",
-                      "icon":  "🌴",
-                      "url":  "games/gta_san_andreas.json",
-                      "updated_at":  "2026-11-29T19:40:00Z"
+                      "id":  "binding_of_isaac",
+                      "title":  "The Binding of Isaac: Rebirth",
+                      "icon":  "💧",
+                      "url":  "games/binding_of_isaac.json",
+                      "updated_at":  "2026-11-29T19:50:00Z"
                   }
               ],
-    "updated_at":  "2026-11-29T19:40:00Z"
+    "updated_at":  "2026-11-29T19:50:00Z"
 }
