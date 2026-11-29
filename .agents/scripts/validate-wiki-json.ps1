@@ -31,6 +31,7 @@ $forbiddenRootKeys = @('game_id', 'name', 'version')
 $validTypes = @('text', 'image', 'youtube', 'video', 'yt')
 $validColors = @('cyan', 'blue', 'gray', 'yellow', 'orange', 'green', 'red', 'purple', 'pink')
 $forbiddenGlossary = '\b(API|JSON|Manifesto|Payload|Schema|(?<!Weapons\s)Cache|PID|Bin' + [char]0x00E1 + 'rio)\b'
+$forbiddenSlintChars = '[\u2190-\u21FF\u2606\u2680-\u2685\u2794-\u27BF\u2264\u2265]'
 
 function Get-WebpDimensions([byte[]]$bytes) {
   if ($bytes.Length -lt 30) { return $null }
@@ -193,6 +194,11 @@ foreach ($gid in $targets) {
       if ([string]::IsNullOrWhiteSpace($cid) -or [string]::IsNullOrWhiteSpace($c.label)) {
         Add-Err "games/$gid.json has category with empty id or label"
       }
+      $csHits = [regex]::Matches([string]$c.label, $forbiddenSlintChars)
+      if ($csHits.Count -gt 0) {
+        $syms = ($csHits | ForEach-Object { 'U+' + ('{0:X4}' -f [int][char]$_.Value) } | Select-Object -Unique) -join ', '
+        Add-Err "games/$gid.json category '$cid' label contains Slint-incompatible symbol(s) ($syms)"
+      }
       if ($cid -eq '__favorites__') {
         Add-Err "games/$gid.json must not define reserved category '__favorites__'"
       }
@@ -286,6 +292,11 @@ foreach ($gid in $targets) {
               $terms = (($gh1 + $gh2) | ForEach-Object { $_.Value }) -join ', '
               Add-Err "games/$gid.json entry id=$eid contains forbidden glossary term(s): $terms"
             }
+            $sh1 = [regex]::Matches(([string]$card.title + ' ' + [string]$card.content), $forbiddenSlintChars)
+            if ($sh1.Count -gt 0) {
+              $syms = ($sh1 | ForEach-Object { 'U+' + ('{0:X4}' -f [int][char]$_.Value) } | Select-Object -Unique) -join ', '
+              Add-Err "games/$gid.json entry id=$eid card contains Slint-incompatible symbol(s) ($syms) - use ASCII '->','<=','>=','[1]..[6]' or standard emojis"
+            }
           }
         }
       }
@@ -294,6 +305,11 @@ foreach ($gid in $targets) {
       if ($tHits.Count -gt 0) {
         $terms = ($tHits | ForEach-Object { $_.Value }) -join ', '
         Add-Err "games/$gid.json entry id=$eid title/subtitle contains forbidden glossary term(s): $terms"
+      }
+      $stHits = [regex]::Matches(([string]$e.title + ' ' + [string]$e.subtitle), $forbiddenSlintChars)
+      if ($stHits.Count -gt 0) {
+        $syms = ($stHits | ForEach-Object { 'U+' + ('{0:X4}' -f [int][char]$_.Value) } | Select-Object -Unique) -join ', '
+        Add-Err "games/$gid.json entry id=$eid title/subtitle contains Slint-incompatible symbol(s) ($syms) - use ASCII '->','<=','>=','[1]..[6]' or standard emojis"
       }
     }
   }

@@ -50,6 +50,7 @@ O usuário final do QuickWik é um **gamer consultando um overlay rápido no mei
    - **`"gray"`** (`Mecânica`, `Atributos`, `Dados Técnicos`): Valores numéricos, escalonamento, durações e cooldowns.
    - **`"red"`** (`⚠️ Atenção (Perdível)`, `Fraqueza / Perigo Letal`): Avisos críticos que podem bloquear 100% / Platina ou matar o jogador instantaneamente.
    - **`"purple"` / `"pink"`** (`Segredo`, `Sinergia Arcana`, `Lore`): Interações ocultas, segredos ou contexto extra.
-3. **Formatação Escaneável**:
+3. **Formatação Escaneável e Compatibilidade Slint/Rust (Zero "Quadrados" / Tofu)**:
    - Prefira listas com `• ` separadas por `\n` em vez de parágrafos longos.
    - Coloque senhas, códigos de cofre ou sequências de botões em um card próprio e enxuto para que o botão **`📋 Copiar`** do QuickWik copie apenas o texto útil ao jogador.
+   - **Símbolos proibidos (viram quadrados `□` no Slint)**: NUNCA use setas Unicode (`➔`, `→`, `➜`, `➤`), faces de dado Unicode (`⚀`..`⚅`), `≤` / `≥` nem estrelas vazadas/dingbats (`☆`). Use sempre ASCII seguro (**`->`**, **`<=`**, **`>=`**, **`[1]`..`[6]`**) e emojis padrão do Windows (ex.: `❤️`, `💙`, `🖤`, `🤍`, `🪙`, `🎲`, `⭐`).
