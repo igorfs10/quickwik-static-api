@@ -2,7 +2,7 @@
     "id":  "binding_of_isaac",
     "title":  "The Binding of Isaac: Rebirth",
     "icon":  "💧",
-    "updated_at":  "2026-11-29T19:40:00Z",
+    "updated_at":  "2026-11-29T19:50:00Z",
     "sources":  [
                     {
                         "name":  "The Binding of Isaac: Rebirth Wiki (Fandom)",
@@ -94,14 +94,14 @@
                     {
                         "id":  2,
                         "title":  "Salas de Dado (Dice Rooms — Faces 1 a 6)",
-                        "subtitle":  "🎲 [1] D4 (Ativos+Passivos) • [3] D20 Andar • [4] D6 Andar • [5] Reinicia Andar • [6] D100",
+                        "subtitle":  "🎲 ⚀ D4 (Ativos+Passivos) • ⚂ D20 Andar • ⚃ D6 Andar • ⚄ Reinicia Andar • ⚅ D100",
                         "category":  "rooms_mechanics",
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
                                                     "title":  "Efeito Exato de Cada Número (1 a 6)",
                                                     "type":  "text",
-                                                    "content":  "• [1] Dado 1 (Efeito D4 — Pessoal): Rerolla TODOS os seus itens ATIVOS e PASSIVOS equipados no personagem (cada um vira outro item do mesmo pool original; ativo continua ativo e passivo continua passivo). ⚠️ No Co-op, ativa SOMENTE para o jogador que pisar no dado!\n• [2] Dado 2 (Efeito D20 local): Rerolla apenas os pickups e trinkets dentro da própria Sala de Dado.\n• [3] Dado 3 (D20 no Andar): Rerolla todos os pickups e trinkets do andar inteiro (incluindo itens de pickup à venda na Loja; ignora Devil/Angel Rooms, Black Markets e Crawl Spaces).\n• [4] Dado 4 (D6 no Andar): Rerolla todos os pedestais de itens ainda não coletados no andar inteiro (Treasure Room, Boss Room, Loja e Secretas; ignora Devil/Angel Rooms, Libraries, Black Markets e Crawl Spaces).\n• [5] Dado 5 (Forget Me Now): Reinicia e gera novamente o andar atual inteiro do zero, mantendo todos os seus itens e atributos!\n• [6] Dado 6 (Efeito D100 Total — Grupo Todo): Combina os Dados [1] + [3] + [4] — rerolla todos os seus itens ATIVOS e PASSIVOS, todos os pickups do andar e todos os pedestais do andar de uma só vez! (No Co-op, ao contrário do Dado 1, afeta os itens de TODOS os jogadores!)",
+                                                    "content":  "• ⚀ Dado 1 (Efeito D4 — Pessoal): Rerolla TODOS os seus itens ATIVOS e PASSIVOS equipados no personagem (cada um vira outro item do mesmo pool original; ativo continua ativo e passivo continua passivo). ⚠️ No Co-op, ativa SOMENTE para o jogador que pisar no dado!\n• ⚁ Dado 2 (Efeito D20 local): Rerolla apenas os pickups e trinkets dentro da própria Sala de Dado.\n• ⚂ Dado 3 (D20 no Andar): Rerolla todos os pickups e trinkets do andar inteiro (incluindo itens de pickup à venda na Loja; ignora Devil/Angel Rooms, Black Markets e Crawl Spaces).\n• ⚃ Dado 4 (D6 no Andar): Rerolla todos os pedestais de itens ainda não coletados no andar inteiro (Treasure Room, Boss Room, Loja e Secretas; ignora Devil/Angel Rooms, Libraries, Black Markets e Crawl Spaces).\n• ⚄ Dado 5 (Forget Me Now): Reinicia e gera novamente o andar atual inteiro do zero, mantendo todos os seus itens e atributos!\n• ⚅ Dado 6 (Efeito D100 Total — Grupo Todo): Combina os Dados ⚀ + ⚂ + ⚃ — rerolla todos os seus itens ATIVOS e PASSIVOS, todos os pickups do andar e todos os pedestais do andar de uma só vez! (No Co-op, ao contrário do Dado 1, afeta os itens de TODOS os jogadores!)",
                                                     "color":  "yellow"
                                                 },
                                                 {
