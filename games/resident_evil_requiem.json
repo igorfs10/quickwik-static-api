@@ -2,7 +2,7 @@
     "id":  "resident_evil_requiem",
     "title":  "Resident Evil Requiem",
     "icon":  "🧟",
-    "updated_at":  "2026-11-27T19:20:00Z",
+    "updated_at":  "2026-11-29T04:30:00Z",
     "sources":  [
                     {
                         "name":  "Evil Resource — Resident Evil Requiem Weaponry Database",
@@ -2059,13 +2059,13 @@
                                                 },
                                                 {
                                                     "type":  "image",
-                                                    "title":  "Centro de Cuidados — 1º Andar (1F)",
+                                                    "title":  "Centro de Cuidados — 1º Andar (1F) (Mapa Completo)",
                                                     "content":  "re9_carecenter1f.webp",
                                                     "color":  "green"
                                                 },
                                                 {
                                                     "type":  "image",
-                                                    "title":  "Centro de Cuidados — 2º Andar (2F)",
+                                                    "title":  "Centro de Cuidados — 2º Andar (2F) (Mapa Completo)",
                                                     "content":  "re9_carecenter2f.webp",
                                                     "color":  "green"
                                                 },
@@ -2077,7 +2077,7 @@
                                                 },
                                                 {
                                                     "type":  "image",
-                                                    "title":  "Centro de Cuidados — Porão (Basement)",
+                                                    "title":  "Centro de Cuidados — Porão (Basement) (Mapa Completo)",
                                                     "content":  "re9_carecenterbasement.webp",
                                                     "color":  "yellow"
                                                 }
@@ -2105,7 +2105,7 @@
                                                 },
                                                 {
                                                     "type":  "image",
-                                                    "title":  "Centro de Pesquisa (Research Facility)",
+                                                    "title":  "Centro de Pesquisa (Research Facility) (Mapa Completo)",
                                                     "content":  "re9_carecenterresearchfacility.webp",
                                                     "color":  "yellow"
                                                 },
@@ -2161,13 +2161,13 @@
                                                 },
                                                 {
                                                     "type":  "image",
-                                                    "title":  "Raccoon City Leste — Ruas Principais (1F)",
+                                                    "title":  "Raccoon City Leste — Ruas Principais (1F) (Mapa Completo)",
                                                     "content":  "re9_raccooncityeast1f.webp",
                                                     "color":  "green"
                                                 },
                                                 {
                                                     "type":  "image",
-                                                    "title":  "Estação Ridgewood — Subsolo (B1)",
+                                                    "title":  "Estação Ridgewood — Subsolo (B1) (Mapa Completo)",
                                                     "content":  "re9_raccooncityeastb1.webp",
                                                     "color":  "yellow"
                                                 },
@@ -2213,7 +2213,7 @@
                                                 },
                                                 {
                                                     "type":  "image",
-                                                    "title":  "Raccoon City Centro (Rua do Orfanato, Kendo \u0026 R.P.D.)",
+                                                    "title":  "Raccoon City Centro (Rua do Orfanato, Kendo \u0026 R.P.D.) (Mapa Completo)",
                                                     "content":  "re9_raccooncitycenter.webp",
                                                     "color":  "yellow"
                                                 },
@@ -2317,19 +2317,19 @@
                                                 },
                                                 {
                                                     "type":  "image",
-                                                    "title":  "ARK — 1º Andar Leste (PANDORA \u0026 Elevadores)",
+                                                    "title":  "ARK — 1º Andar Leste (PANDORA \u0026 Elevadores) (Mapa Completo)",
                                                     "content":  "re9_ark1feast.webp",
                                                     "color":  "green"
                                                 },
                                                 {
                                                     "type":  "image",
-                                                    "title":  "ARK — Subsolo B1",
+                                                    "title":  "ARK — Subsolo B1 (Mapa Completo)",
                                                     "content":  "re9_arkb1.webp",
                                                     "color":  "green"
                                                 },
                                                 {
                                                     "type":  "image",
-                                                    "title":  "ARK — Subsolo B2 (Monitor Control Room)",
+                                                    "title":  "ARK — Subsolo B2 (Monitor Control Room) (Mapa Completo)",
                                                     "content":  "re9_arkb2.webp",
                                                     "color":  "yellow"
                                                 },
@@ -2341,7 +2341,7 @@
                                                 },
                                                 {
                                                     "type":  "image",
-                                                    "title":  "ARK — Subsolo B4 (Repositório 11 \u0026 Lixão)",
+                                                    "title":  "ARK — Subsolo B4 (Repositório 11 \u0026 Lixão) (Mapa Completo)",
                                                     "content":  "re9_arkb4.webp",
                                                     "color":  "green"
                                                 },
