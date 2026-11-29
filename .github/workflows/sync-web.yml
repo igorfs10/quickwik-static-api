@@ -90,7 +90,7 @@ jobs:
             git -C /tmp/web-repo checkout --orphan web
           fi
 
-          rsync -a --delete --exclude='.git' /tmp/web-dist/ /tmp/web-repo/
+          rsync -ac --delete --exclude='.git' /tmp/web-dist/ /tmp/web-repo/
 
           cd /tmp/web-repo
           git config user.name "github-actions[bot]"
