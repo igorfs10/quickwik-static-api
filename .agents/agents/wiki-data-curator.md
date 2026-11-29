@@ -55,7 +55,7 @@ Sempre que o usuário pedir para criar um novo jogo, adicionar categorias/itens 
 4. **Redação Focada em In-Game Overlay & Compatibilidade Slint**:
    - O jogador consulta o QuickWik no meio da partida (`Alt+F12`). Portanto, evite textos vagos ou prolixos.
    - Use **tópicos diretos (`• `)**, valores exatos (porcentagens, custos, coordenadas/regiões, nomes de NPCs), alertas visuais (`⚠️` para itens/troféus perdíveis ou imunidades) e mantenha os nomes em **Inglês + Português** no `title` quando a comunidade usar ambos (ex.: `"Golden Seed (Semente Dourada)"`).
-   - **Proibido símbolos incompatíveis com Slint/Rust**: NUNCA use setas Unicode (`➔`, `→`, `➜`, `➤`), `≤`/`≥` nem `☆` (renderizam como quadrado `□` no app). Use sempre ASCII **`->`**, **`<=`**, **`>=`** e emojis padrão (`❤️`, `💙`, `🖤`, `🤍`, `🪙`, `🎲`, `⭐`; faces `⚀..⚅` são permitidas).
+   - **Proibido símbolos incompatíveis com Slint/Rust**: NUNCA use setas Unicode (`➔`, `→`, `➜`, `➤`), dados Unicode (`⚀`..`⚅`), `≤`/`≥` nem `☆` (renderizam como quadrado `□` no app). Use sempre ASCII **`->`**, **`<=`**, **`>=`**, **`[1]`..`[6]`** e emojis padrão (`❤️`, `💙`, `🖤`, `🤍`, `🪙`, `🎲`, `⭐`).
 
 ---
 
