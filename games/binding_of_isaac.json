@@ -2,7 +2,7 @@
     "id":  "binding_of_isaac",
     "title":  "The Binding of Isaac: Rebirth",
     "icon":  "💧",
-    "updated_at":  "2026-11-29T05:00:00Z",
+    "updated_at":  "2026-11-29T19:40:00Z",
     "sources":  [
                     {
                         "name":  "The Binding of Isaac: Rebirth Wiki (Fandom)",
@@ -94,14 +94,14 @@
                     {
                         "id":  2,
                         "title":  "Salas de Dado (Dice Rooms — Faces 1 a 6)",
-                        "subtitle":  "🎲 1 = Seus Itens • 3 = Pickups Andar • 4 = Pedestais Andar • 5 = Reinicia Andar • 6 = Tudo",
+                        "subtitle":  "🎲 [1] D4 (Ativos+Passivos) • [3] D20 Andar • [4] D6 Andar • [5] Reinicia Andar • [6] D100",
                         "category":  "rooms_mechanics",
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
                                                     "title":  "Efeito Exato de Cada Número (1 a 6)",
                                                     "type":  "text",
-                                                    "content":  "• ⚀ Dado 1 (Efeito D4 / D100): Rerolla TODOS os seus itens passivos equipados no personagem.\n• ⚁ Dado 2 (Efeito D20 local): Rerolla apenas os pickups (moedas, chaves, bombas, baús, corações) dentro da própria Sala de Dado.\n• ⚂ Dado 3 (D20 no Andar): Rerolla todos os pickups e trinkets do andar inteiro (incluindo itens de pickup à venda na Loja).\n• ⚃ Dado 4 (D6 no Andar): Rerolla todos os pedestais de itens já gerados no andar inteiro (Treasure Room, Boss Room, Loja e Secretas).\n• ⚄ Dado 5 (Forget Me Now): Reinicia e gera novamente o andar atual inteiro do zero, mantendo todos os seus itens e atributos!\n• ⚅ Dado 6 (Efeito D100 Total): Combina os Dados 1 + 3 + 4 — rerolla seus itens equipados, todos os pickups do andar e todos os pedestais do andar de uma só vez!",
+                                                    "content":  "• [1] Dado 1 (Efeito D4 — Pessoal): Rerolla TODOS os seus itens ATIVOS e PASSIVOS equipados no personagem (cada um vira outro item do mesmo pool original; ativo continua ativo e passivo continua passivo). ⚠️ No Co-op, ativa SOMENTE para o jogador que pisar no dado!\n• [2] Dado 2 (Efeito D20 local): Rerolla apenas os pickups e trinkets dentro da própria Sala de Dado.\n• [3] Dado 3 (D20 no Andar): Rerolla todos os pickups e trinkets do andar inteiro (incluindo itens de pickup à venda na Loja; ignora Devil/Angel Rooms, Black Markets e Crawl Spaces).\n• [4] Dado 4 (D6 no Andar): Rerolla todos os pedestais de itens ainda não coletados no andar inteiro (Treasure Room, Boss Room, Loja e Secretas; ignora Devil/Angel Rooms, Libraries, Black Markets e Crawl Spaces).\n• [5] Dado 5 (Forget Me Now): Reinicia e gera novamente o andar atual inteiro do zero, mantendo todos os seus itens e atributos!\n• [6] Dado 6 (Efeito D100 Total — Grupo Todo): Combina os Dados [1] + [3] + [4] — rerolla todos os seus itens ATIVOS e PASSIVOS, todos os pickups do andar e todos os pedestais do andar de uma só vez! (No Co-op, ao contrário do Dado 1, afeta os itens de TODOS os jogadores!)",
                                                     "color":  "yellow"
                                                 },
                                                 {
@@ -117,7 +117,7 @@
                                                     "color":  "green"
                                                 }
                                             ],
-                        "tags":  "dice room sala de dado faces numeros 1 2 3 4 5 6 pips d4 d6 d20 d100 forget me now reroll"
+                        "tags":  "dice room sala de dado faces numeros 1 2 3 4 5 6 pips d4 d6 d20 d100 forget me now reroll ativo passivo co-op coop pisa"
                     },
                     {
                         "id":  3,
@@ -256,7 +256,7 @@
                     {
                         "id":  8,
                         "title":  "Spindown Dice (Tabela -1 ID)",
-                        "subtitle":  "🎲 Quality 4 • Subtrai 1 do ID dos pedestais na sala • Tooth Picks ➔ Sacred Heart",
+                        "subtitle":  "🎲 Quality 4 • Subtrai 1 do ID dos pedestais na sala • Tooth Picks -\u003e Sacred Heart",
                         "category":  "items",
                         "spoiler":  true,
                         "additional_data":  [
@@ -269,7 +269,7 @@
                                                 {
                                                     "title":  "Efeito \u0026 Pool",
                                                     "type":  "text",
-                                                    "content":  "• Quality 4 | Ativo (6 cargas) | Pool: Sala Secreta (Secret Room).\n• Subtrai 1 da numeração interna de todos os pedestais da sala atual.\n• Melhores conversões (-1 ID):\n  - Tooth Picks (183) ➔ Sacred Heart (182)\n  - Blood Bag (119) ➔ Brimstone (118)\n  - Bot Fly (629) ➔ Death Certificate (628)\n  - Lil Abaddon (679) ➔ C Section (678)\n  - Knockout Drops (637) ➔ R Key (636)\n  - Nancy Bombs (563) ➔ Rock Bottom (562)\n  - Belly Jelly (690) ➔ Glitched Crown (689)\n  - Lazarus\u0027 Rags (332) ➔ Godhead (331)\n  - Azazel\u0027s Rage (699) ➔ Twisted Pair (698)\n  - Consolation Prize (644) ➔ Revelation (643)\n  - Wavy Cap (582) ➔ Psy Fly (581)\n  - Hypercoagulation (724) ➔ Spindown Dice (723)",
+                                                    "content":  "• Quality 4 | Ativo (6 cargas) | Pool: Sala Secreta (Secret Room).\n• Subtrai 1 da numeração interna de todos os pedestais da sala atual.\n• Melhores conversões (-1 ID):\n  - Tooth Picks (183) -\u003e Sacred Heart (182)\n  - Blood Bag (119) -\u003e Brimstone (118)\n  - Bot Fly (629) -\u003e Death Certificate (628)\n  - Lil Abaddon (679) -\u003e C Section (678)\n  - Knockout Drops (637) -\u003e R Key (636)\n  - Nancy Bombs (563) -\u003e Rock Bottom (562)\n  - Belly Jelly (690) -\u003e Glitched Crown (689)\n  - Lazarus\u0027 Rags (332) -\u003e Godhead (331)\n  - Azazel\u0027s Rage (699) -\u003e Twisted Pair (698)\n  - Consolation Prize (644) -\u003e Revelation (643)\n  - Wavy Cap (582) -\u003e Psy Fly (581)\n  - Hypercoagulation (724) -\u003e Spindown Dice (723)",
                                                     "color":  "cyan"
                                                 },
                                                 {
@@ -1350,7 +1350,7 @@
                     {
                         "id":  40,
                         "title":  "Progressão de Rotas Clássicas (Polaroid, Negative, ??? \u0026 Lamb)",
-                        "subtitle":  "🗺️ 11x Mom\u0027s Heart ➔ It Lives! • 5x Isaac = Polaroid • 5x Satan = Negative",
+                        "subtitle":  "🗺️ 11x Mom\u0027s Heart -\u003e It Lives! • 5x Isaac = Polaroid • 5x Satan = Negative",
                         "category":  "routes_unlocks",
                         "spoiler":  true,
                         "additional_data":  [
@@ -1363,7 +1363,7 @@
                                                 {
                                                     "title":  "Como Acessar The Chest e Dark Room",
                                                     "type":  "text",
-                                                    "content":  "• The Chest (Chefe: ??? / Blue Baby): pegue The Polaroid na Mom ➔ suba pelo feixe de luz para Cathedral ➔ vença Isaac e toque no baú.\n• Dark Room (Chefe: The Lamb): pegue The Negative na Mom ➔ desça pelo alçapão para Sheol ➔ vença Satan e toque no baú (ou pule direto na 12ª+ pisada da Sala de Sacrifício!).",
+                                                    "content":  "• The Chest (Chefe: ??? / Blue Baby): pegue The Polaroid na Mom -\u003e suba pelo feixe de luz para Cathedral -\u003e vença Isaac e toque no baú.\n• Dark Room (Chefe: The Lamb): pegue The Negative na Mom -\u003e desça pelo alçapão para Sheol -\u003e vença Satan e toque no baú (ou pule direto na 12ª+ pisada da Sala de Sacrifício!).",
                                                     "color":  "yellow"
                                                 }
                                             ],
@@ -1416,7 +1416,7 @@
                     {
                         "id":  43,
                         "title":  "Rota da Mother / Corpse (Repentance — Passo a Passo)",
-                        "subtitle":  "🔪 Downpour II (Fogo Branco + Espelho) ➔ Mines II (3 Botões + Fuga) ➔ Mausoleum II",
+                        "subtitle":  "🔪 Downpour II (Fogo Branco + Espelho) -\u003e Mines II (3 Botões + Fuga) -\u003e Mausoleum II",
                         "category":  "routes_unlocks",
                         "spoiler":  true,
                         "additional_data":  [
@@ -1429,19 +1429,19 @@
                                                 {
                                                     "title":  "1. Knife Piece 1 (Downpour II / Dross II)",
                                                     "type":  "text",
-                                                    "content":  "• Após derrotar Hush 3 vezes no save, portas alternativas aparecem.\n• Gaste 1 Chave (após Basement I ou II) para entrar em Downpour/Dross.\n• Em Downpour II / Dross II: encoste na Fogueira Branca (você vira The Lost temporariamente com Holy Mantle) ➔ atravesse o Espelho grande ➔ vá até a Treasure Room do Mundo Espelhado pegar a Knife Piece 1 (opcional: mate o chefe espelhado para +1 item extra!) ➔ volte pelo espelho.",
+                                                    "content":  "• Após derrotar Hush 3 vezes no save, portas alternativas aparecem.\n• Gaste 1 Chave (após Basement I ou II) para entrar em Downpour/Dross.\n• Em Downpour II / Dross II: encoste na Fogueira Branca (você vira The Lost temporariamente com Holy Mantle) -\u003e atravesse o Espelho grande -\u003e vá até a Treasure Room do Mundo Espelhado pegar a Knife Piece 1 (opcional: mate o chefe espelhado para +1 item extra!) -\u003e volte pelo espelho.",
                                                     "color":  "cyan"
                                                 },
                                                 {
                                                     "title":  "2. Knife Piece 2 (Mines II / Ashpit II)",
                                                     "type":  "text",
-                                                    "content":  "• Gaste 2 Bombas para entrar em Mines/Ashpit.\n• Em Mines II / Ashpit II: aperte os 3 Botões Amarelos espalhados pelo mapa para montar os trilhos ➔ suba na vagoneta na sala da porta trancada.\n• Na área isolada (seus itens e voo ficam desativados!): pegue a Knife Piece 2 e fuja de volta esquivando das investidas da Mom\u0027s Shadow e usando as bombas das salas nos bloqueios.",
+                                                    "content":  "• Gaste 2 Bombas para entrar em Mines/Ashpit.\n• Em Mines II / Ashpit II: aperte os 3 Botões Amarelos espalhados pelo mapa para montar os trilhos -\u003e suba na vagoneta na sala da porta trancada.\n• Na área isolada (seus itens e voo ficam desativados!): pegue a Knife Piece 2 e fuja de volta esquivando das investidas da Mom\u0027s Shadow e usando as bombas das salas nos bloqueios.",
                                                     "color":  "yellow"
                                                 },
                                                 {
                                                     "title":  "3. Porta de Carne \u0026 Corpse (Mausoleum II / Gehenna II)",
                                                     "type":  "text",
-                                                    "content":  "• Gaste 2 Corações para entrar em Mausoleum/Gehenna.\n• Em Mausoleum II / Gehenna II: vença a Mom ➔ atire a faca completa na Porta de Carne Vermelha para rasgá-la ➔ vença a versão alternativa de Mom\u0027s Heart (sem perder pacto se tomar dano fora, mas cuidado!) ➔ desça pelo buraco aberto para Corpse I e Corpse II (Mother)!",
+                                                    "content":  "• Gaste 2 Corações para entrar em Mausoleum/Gehenna.\n• Em Mausoleum II / Gehenna II: vença a Mom -\u003e atire a faca completa na Porta de Carne Vermelha para rasgá-la -\u003e vença a versão alternativa de Mom\u0027s Heart (sem perder pacto se tomar dano fora, mas cuidado!) -\u003e desça pelo buraco aberto para Corpse I e Corpse II (Mother)!",
                                                     "color":  "red"
                                                 }
                                             ],
@@ -1450,7 +1450,7 @@
                     {
                         "id":  44,
                         "title":  "Rota de Dogma \u0026 The Beast / Ascent (Repentance — Passo a Passo)",
-                        "subtitle":  "📺 Caveira com X (Depths II) = The Fool ➔ Polaroid/Negative na Mom ➔ Strange Door ➔ Home!",
+                        "subtitle":  "📺 Caveira com X (Depths II) = The Fool -\u003e Polaroid/Negative na Mom -\u003e Strange Door -\u003e Home!",
                         "category":  "routes_unlocks",
                         "spoiler":  true,
                         "additional_data":  [
@@ -1469,7 +1469,7 @@
                                                 {
                                                     "title":  "Subida (Ascent) \u0026 Batalha em Home",
                                                     "type":  "text",
-                                                    "content":  "5. Encoste na Strange Door na sala inicial (ela consome o Polaroid/Negative — ou você pode abrir usando o trinket Faded Polaroid, Broken Padlock ou Sharp Key!) para entrar em Mausoleum/Gehenna II especial.\n6. Pegue o item Dad\u0027s Note no pedestal do chefe para iniciar o Ascent (você revisita todos os andares anteriores de trás para frente, podendo pegar Treasure Rooms e Planetários que pulou na ida!).\n7. Em Home: durma na cama da Mamãe (cura toda sua vida vermelha ou dá +3 Soul Hearts se não tiver contêineres vermelhos!) e toque na TV ligada da sala para enfrentar Dogma ➔ os 4 Ultra Cavaleiros ➔ The Beast! (Ao vencer Dogma, você ganha Voo + Holy Mantle + cura mínima de 6 corações para a luta final!).",
+                                                    "content":  "5. Encoste na Strange Door na sala inicial (ela consome o Polaroid/Negative — ou você pode abrir usando o trinket Faded Polaroid, Broken Padlock ou Sharp Key!) para entrar em Mausoleum/Gehenna II especial.\n6. Pegue o item Dad\u0027s Note no pedestal do chefe para iniciar o Ascent (você revisita todos os andares anteriores de trás para frente, podendo pegar Treasure Rooms e Planetários que pulou na ida!).\n7. Em Home: durma na cama da Mamãe (cura toda sua vida vermelha ou dá +3 Soul Hearts se não tiver contêineres vermelhos!) e toque na TV ligada da sala para enfrentar Dogma -\u003e os 4 Ultra Cavaleiros -\u003e The Beast! (Ao vencer Dogma, você ganha Voo + Holy Mantle + cura mínima de 6 corações para a luta final!).",
                                                     "color":  "cyan"
                                                 }
                                             ],
@@ -1478,7 +1478,7 @@
                     {
                         "id":  45,
                         "title":  "Como Desbloquear os 17 Personagens Tainted (Truque da Cracked Key)",
-                        "subtitle":  "🔑 Largue qualquer Trinket numa Boss/Treasure Room na ida ➔ Vira Cracked Key no Ascent!",
+                        "subtitle":  "🔑 Largue qualquer Trinket numa Boss/Treasure Room na ida -\u003e Vira Cracked Key no Ascent!",
                         "category":  "routes_unlocks",
                         "spoiler":  true,
                         "additional_data":  [
@@ -1567,10 +1567,22 @@
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
-                                                    "type":  "text",
-                                                    "content":  "• Isaac: 3 Corações Vermelhos | 3.50 Dano | 1.00 Tears | 1.00 Vel. | 0 Sorte | Começa com 1 Bomba e The D6 (após desbloquear).\n• Tainted Isaac: 3 Corações Vermelhos | Mesmos atributos base | Limite de 8 itens passivos simultâneos (pode trocar itens soltando os antigos no chão!).",
+                                                    "title":  "Personagem: Isaac",
+                                                    "type":  "image",
+                                                    "content":  "isaac.webp",
                                                     "color":  "cyan"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: ❤️❤️❤️ (3 Corações Vermelhos)\n• Status: ⚔️ 3.50 Dano (1.0x) | 💧 2.73 Lágrimas | 👟 1.00 Vel. | 🍀 0 Sorte\n• Começa com: 💣 1 Bomba + 🎲 The D6 (após desbloquear com ???).",
+                                                    "color":  "cyan"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: ❤️❤️❤️ (3 Corações Vermelhos)\n• Limite de Inventário: máximo de 8 itens passivos simultâneos (solte os antigos no chão para trocar; Birthright sobe para 12!).\n• Mecânica Tainted: todo pedestal gerado alterna entre 2 opções. Itens que dão vida extra ou contam para transformações continuam valendo mesmo após serem soltos!",
+                                                    "color":  "purple"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
@@ -1579,13 +1591,7 @@
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Todo pedestal gerado alterna entre 2 opções. Itens que aumentam HP (ou transformações ao tocar) continuam dando seus efeitos/transformações mesmo após soltá-los (Birthright sobe o limite de 8 para 12!).",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Isaac (Normal): Mom\u0027s Knife (Satan), The D20 (???), Missing Poster (The Lamb — libera The Lost!), D Infinity (Delirium), Options? (The Beast), Meat Cleaver (Mother).\n• Tainted Isaac: Glitched Crown (The Beast!), Spindown Dice (Delirium!), Mega Chest (Mega Satan), Soul of Isaac (Boss Rush+Hush), The Stars? (Greedier), Mom\u0027s Lock (4 chefes).",
                                                     "color":  "green"
@@ -1601,25 +1607,31 @@
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Personagem: Magdalene",
+                                                    "type":  "image",
+                                                    "content":  "magdalene.webp",
+                                                    "color":  "red"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• Magdalene: 4 Corações Vermelhos | 3.50 Dano | 1.00 Tears | 0.85 Vel. (lenta até completar Desafio #32 Aprils Fool que dá pílula Full Health) | Começa com Yum Heart.\n• Tainted Magdalene: 4 Corações Vermelhos (os 2 extras drenam com o tempo) | Ataque de abraço corpo a corpo + Yum Heart no bolso.",
+                                                    "content":  "• Vida: ❤️❤️❤️❤️ (4 Corações Vermelhos)\n• Status: ⚔️ 3.50 Dano (1.0x) | 💧 2.73 Lágrimas | 👟 0.85 Vel. (lenta) | 🍀 0 Sorte\n• Começa com: 💗 Yum Heart (+1 ❤️ de cura a cada 4 salas) + pílula Full Health (após Desafio #32 Aprils Fool!).",
                                                     "color":  "cyan"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: ❤️❤️ permanentes + ❤️❤️ extras temporários (a vida acima de 2 corações drena aos poucos!)\n• Bolso (Ativo): 💗 Yum Heart + ataque de abraço corpo a corpo.\n• Mecânica Tainted: inimigos mortos pelo abraço derrubam meios corações temporários que curam na hora. Excelente para farmar Salas de Sacrifício logo no Andar 1!",
+                                                    "color":  "red"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
                                                     "type":  "text",
-                                                    "content":  "• Magdalene: acumule 7 ou mais contêineres de Coração Vermelho ao mesmo tempo em uma partida.\n• Tainted Magdalene: abra o armário secreto em Home jogando com Magdalene.",
+                                                    "content":  "• Magdalene: acumule 7 ou mais contêineres de ❤️ Coração Vermelho ao mesmo tempo em uma partida.\n• Tainted Magdalene: abra o armário secreto em Home jogando com Magdalene.",
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Inimigos mortos pelo abraço soltam meios corações temporários que curam na hora. Excelente para farmar Salas de Sacrifício logo no Basement I e combar com Sharp Plug / Habit!",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Magdalene (Normal): Guardian Angel (Satan), Maggy\u0027s Bow (Boss Rush), Purity (Hush), Eucharist (Delirium!), Censer (Greed), Glyph of Balance (Greedier).\n• Tainted Magdalene: Queen of Hearts (Mega Satan), Belly Jelly (The Beast), Hypercoagulation (Delirium), Soul of Magdalene (Boss Rush+Hush), The Lovers? (Greedier!).",
                                                     "color":  "green"
@@ -1635,10 +1647,22 @@
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Personagem: Cain",
+                                                    "type":  "image",
+                                                    "content":  "cain.webp",
+                                                    "color":  "yellow"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• Cain: 2 Corações Vermelhos | 4.20 Dano (1.2x) | 1.30 Vel. | 5.25 Alcance | 1 Sorte | Começa com Lucky Foot (converte TODAS as pílulas ruins em boas e melhora máquinas!) e Paperclip (abre Baús Dourados sem gastar chave após doar 68¢ na Greed Machine!).\n• Tainted Cain: 2 Corações Vermelhos | 1.2x Dano | Começa com Bag of Crafting no bolso.",
+                                                    "content":  "• Vida: ❤️❤️ (2 Corações Vermelhos)\n• Status: ⚔️ 4.20 Dano (1.2x) | 💧 2.73 Lágrimas | 👟 1.30 Vel. | 🍀 +1 Sorte\n• Começa com: 🔑 1 Chave + Lucky Foot (TODAS as pílulas ruins viram boas + melhora máquinas!) + Paperclip (baús dourados grátis após doar 68¢ na Greed Machine!).",
                                                     "color":  "cyan"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: ❤️❤️ (2 Corações Vermelhos) | ⚔️ 4.20 Dano (1.2x)\n• Bolso (Ativo): 🎒 Bag of Crafting.\n• Mecânica Tainted: não pega NENHUM item normal de pedestal — todo pedestal explode em pickups do chão para você combinar 8 e fabricar qualquer item do jogo (veja entrada #26 para receitas fixas!).",
+                                                    "color":  "purple"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
@@ -1647,13 +1671,7 @@
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Não consegue pegar nenhum item normal de pedestal — todo pedestal vira um monte de pickups no chão para você coletar e misturar na Bag of Crafting (veja entrada #26 para receitas fixas!).",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Cain (Normal): A Bag of Pennies (Isaac), Abel (The Lamb), Silver Dollar (Delirium), Guppy\u0027s Eye (Mother!), A Pound of Flesh (The Beast).\n• Tainted Cain: Bag of Crafting (Delirium), Gold Pill (Mega Satan!), Soul of Cain (Boss Rush+Hush!), Wheel of Fortune? (Greedier), Gilded Key (4 chefes).",
                                                     "color":  "green"
@@ -1669,10 +1687,22 @@
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Personagem: Judas",
+                                                    "type":  "image",
+                                                    "content":  "judas.webp",
+                                                    "color":  "red"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• Judas: 1 Coração Vermelho (muito frágil!) | 4.72 Dano (1.35x) | 1.10 Vel. | Começa com The Book of Belial (+2.0 Dano na sala e +12.5% chance de Pacto) e 3 moedas.\n• Tainted Judas: 2 Black Hearts (sem contêiner vermelho!) | 1.35x Dano | Começa com Dark Arts no bolso.",
-                                                    "color":  "cyan"
+                                                    "content":  "• Vida: ❤️ (APENAS 1 Coração Vermelho — muito frágil!)\n• Status: ⚔️ 4.72 Dano (1.35x) | 💧 2.73 Lágrimas | 👟 1.10 Vel. | 🍀 0 Sorte\n• Começa com: 🪙 3 Moedas + 📖 The Book of Belial (+2.0 Dano na sala e +12.5% chance de Pacto).",
+                                                    "color":  "red"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: 🖤🖤 (2 Corações Pretos — SEM contêiner vermelho! Qualquer upgrade de HP vira 🖤 Coração Preto!)\n• Bolso (Ativo): 🌑 Dark Arts | ⚔️ 1.35x Dano.\n• Mecânica Tainted: ativar Dark Arts deixa você invulnerável e veloz por ~1s para atravessar inimigos e balas — ao terminar, todos levam dano massivo e aumentam muito seu Dano na sala!",
+                                                    "color":  "purple"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
@@ -1681,13 +1711,7 @@
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Usar Dark Arts deixa você invulnerável e veloz por 1 segundo para atravessar inimigos e balas — ao voltar, todos os atravessados levam dano altíssimo e aumentam seu Dano na sala!",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Judas (Normal): Curved Horn (The Lamb — trinket +2 Dano!), Judas\u0027 Shadow (Boss Rush), Eye of Belial (Greedier), Redemption (The Beast), Akeldama (Mother).\n• Tainted Judas: Dark Arts (Delirium), Sanguine Bond (The Beast), Black Sack (Mega Satan), Soul of Judas (Boss Rush+Hush), The Magician? (Greedier).",
                                                     "color":  "green"
@@ -1703,25 +1727,31 @@
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Personagem: ??? (Blue Baby)",
+                                                    "type":  "image",
+                                                    "content":  "blue_baby.webp",
+                                                    "color":  "blue"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• ???: 3 Soul Hearts (impossível ter Coração Vermelho) | 3.67 Dano (1.05x) | 1.10 Vel. | Começa com The Poop (em Repentance+, destruir cocô com ele cria moscas).\n• Tainted ???: 3 Soul Hearts | Sem bombas tradicionais! Usa 9 tipos de cocôs arremessáveis/explosivos no bolso.",
-                                                    "color":  "cyan"
+                                                    "content":  "• Vida: 💙💙💙 (3 Soul Hearts — IMPOSSÍVEL ter Coração Vermelho; qualquer HP extra vira 💙 Soul Heart!)\n• Status: ⚔️ 3.67 Dano (1.05x) | 💧 2.73 Lágrimas | 👟 1.10 Vel. | 🍀 0 Sorte\n• Começa com: 💩 The Poop (em Repentance+, destruir o cocô criado gera moscas aliadas!).",
+                                                    "color":  "blue"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: 💙💙💙 (3 Soul Hearts — sem contêiner vermelho!)\n• Mecânica Tainted: não usa 💣 Bombas comuns! No bolso ele guarda até 9 tipos de cocôs arremessáveis/explosivos (Hold).\n• Combo Forte: jogue cocô verde venenoso + cocô de fogo para explodir a sala inteira, ou use cocô sagrado para ganhar aura com +Fire Rate e +Dano!",
+                                                    "color":  "blue"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
                                                     "type":  "text",
-                                                    "content":  "• ???: derrote Mom\u0027s Heart 10 vezes.\n• Tainted ???: abra o armário secreto em Home jogando com ???.",
+                                                    "content":  "• ??? (Blue Baby): derrote Mom\u0027s Heart 10 vezes.\n• Tainted ???: abra o armário secreto em Home jogando com ???.",
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Bombas normais viram cocôs de reserva. Combine cocô verde venenoso + cocô de fogo para explodir a sala inteira, ou use cocô sagrado para ganhar +Fire Rate e +Dano na aura!",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• ??? (Normal): The D6 (Isaac — prioridade nº 1 do jogo!), Eternal D6 (Mother!), Forget Me Now (Satan), Fate (???), Fate\u0027s Reward (Hush), Montezuma\u0027s Revenge (The Beast).\n• Tainted ???: IBS (Delirium), The Swarm (The Beast), Charming Poop (Mega Satan), Soul of ??? (Boss Rush+Hush), The Emperor? (Greedier).",
                                                     "color":  "green"
@@ -1737,10 +1767,22 @@
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Personagem: Eve",
+                                                    "type":  "image",
+                                                    "content":  "eve.webp",
+                                                    "color":  "purple"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• Eve: 2 Corações Vermelhos | 2.62 Dano base (0.75x) -\u003e vira 1.0x quando em \u003c=1 Coração Vermelho | 1.24 Vel. | Começa com Whore of Babylon (ativa sempre em \u003c=1 Coração Vermelho na Eve!), Dead Bird e Razor Blade (após doar 439¢ na Greed Machine).\n• Tainted Eve: 2 Corações Vermelhos | Começa com Sumptorium no bolso.",
+                                                    "content":  "• Vida: ❤️❤️ (2 Corações Vermelhos)\n• Status: ⚔️ 2.62 Dano (0.75x) -\u003e sobe para 1.0x com Whore of Babylon ativa em \u003c= 1 ❤️ Vermelho! | 👟 1.24 Vel. | 🍀 0 Sorte\n• Começa com: 😈 Whore of Babylon + 🐦 Dead Bird + 🪒 Razor Blade (após doar 439¢ na Greed Machine!).",
                                                     "color":  "cyan"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: ❤️❤️ (2 Corações Vermelhos)\n• Bolso (Ativo): 🩸 Sumptorium.\n• Mecânica Tainted: atirar por 2 segundos consome meio coração para criar um Coágulo aliado que atira com você (copiando seus efeitos de lágrima!). Use Sumptorium para puxar todos os coágulos de volta e recuperar a vida!",
+                                                    "color":  "red"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
@@ -1749,13 +1791,7 @@
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Atirar por 2 segundos consome meio coração para criar um Coágulo aliado que dispara junto com você (inclusive copiando efeitos das suas lágrimas!). Use Sumptorium para puxar todos os coágulos de volta e recuperar a vida!",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Eve (Normal): Sacrificial Dagger (???), Eve\u0027s Mascara (Boss Rush), Athame (Hush), Dull Razor (Delirium), Cracked Orb (The Beast).\n• Tainted Eve: Sumptorium (Delirium), Heartbreak (The Beast), Horse Pill (Mega Satan!), Soul of Eve (Boss Rush+Hush), The Empress? (Greedier), Strange Key (4 chefes).",
                                                     "color":  "green"
@@ -1771,10 +1807,22 @@
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Personagem: Samson",
+                                                    "type":  "image",
+                                                    "content":  "samson.webp",
+                                                    "color":  "red"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• Samson: 3 Corações Vermelhos | 3.50 Dano | -0.1 Tears | 1.10 Vel. | Começa com Bloody Lust (ganha até +6.5 Dano no andar ao sofrer dano) e Child\u0027s Heart.\n• Tainted Samson: 3 Corações Vermelhos | Fúria Berserk automática ao causar/receber dano.",
+                                                    "content":  "• Vida: ❤️❤️❤️ (3 Corações Vermelhos)\n• Status: ⚔️ 3.50 Dano | 💧 -0.1 Tears | 👟 1.10 Vel. | 🍀 0 Sorte\n• Começa com: 🩸 Bloody Lust (ganha até +6.5 Dano no andar conforme sofre dano!) + trinket Child\u0027s Heart (após desafio/desbloqueio).",
                                                     "color":  "cyan"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: ❤️❤️❤️ (3 Corações Vermelhos)\n• Mecânica Tainted: ao causar ou sofrer dano suficiente, enche uma barra de Fúria Berserk automática — troca as lágrimas por uma clava pesada corpo a corpo que atravessa tudo com dano e velocidade absurdos (abates prolongam o Berserk!).",
+                                                    "color":  "purple"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
@@ -1783,13 +1831,7 @@
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Quando a barra de fúria enche, Tainted Samson troca as lágrimas por uma clava pesada corpo a corpo que atravessa inimigos com velocidade e dano absurdos (matar inimigos prolonga o Berserk!).",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Samson (Normal): Samson\u0027s Chains (Boss Rush), Lusty Blood (Ultra Greed), Bloody Gust (Mother), Samson\u0027s Lock (The Lamb).\n• Tainted Samson: Crane Game (Mega Satan — prioridade máxima!), Berserk! (Delirium), Larynx (The Beast), Soul of Samson (Boss Rush+Hush), Strength? (Greedier).",
                                                     "color":  "green"
@@ -1805,10 +1847,22 @@
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Personagem: Azazel",
+                                                    "type":  "image",
+                                                    "content":  "azazel.webp",
+                                                    "color":  "purple"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• Azazel: 3 Black Hearts (sem contêiner vermelho!) | 5.25 Dano (1.5x) | 1.25 Vel. | Voo nativo | Brimstone curto + carta 0 - The Fool.\n• Tainted Azazel: 3 Black Hearts | Sem voo! | Dispara um Brimstone longo e fino + Espirro (Hemoptysis) que amaldiçoa inimigos.",
-                                                    "color":  "cyan"
+                                                    "content":  "• Vida: 🖤🖤🖤 (3 Corações Pretos — SEM contêiner vermelho inicial!)\n• Status: ⚔️ 5.25 Dano (1.5x) | 👟 1.25 Vel. | 🪽 Voo nativo | 🍀 0 Sorte\n• Começa com: Feixe curto de Brimstone + carta 0 - The Fool.",
+                                                    "color":  "purple"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: 🖤🖤🖤 (3 Corações Pretos) | ⚠️ SEM VOO!\n• Mecânica Tainted: dispara um Brimstone longo e estreito + Espirro de curto alcance (Hemoptysis).\n• Combo: inimigos atingidos pelo espirro ficam marcados em roxo — o feixe fino causa 2x Dano neles e os faz explodir em sangue ao morrer!",
+                                                    "color":  "purple"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
@@ -1817,13 +1871,7 @@
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Inimigos atingidos pelo espirro de perto recebem uma marca roxa: ao levar dano do feixe fino de Brimstone, sofrem 2x de dano e explodem em sangue ao morrer!",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Azazel (Normal): The Nail (Boss Rush), Abaddon (???), Maw of the Void (Hush!), Satanic Bible (Isaac), Lilith (Ultra Greed!), Lil Abaddon (The Beast), Devil\u0027s Crown (Mother).\n• Tainted Azazel: Azazel\u0027s Rage (The Beast), Hemoptysis (Delirium), Hell Game (Mega Satan), Soul of Azazel (Boss Rush+Hush), The Devil? (Greedier), Wicked Crown (4 chefes).",
                                                     "color":  "green"
@@ -1839,25 +1887,31 @@
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
-                                                    "type":  "text",
-                                                    "content":  "• Lazarus: 3 Corações Vermelhos | 3.50 Dano | 1.00 Vel. | -1 Sorte | Pílula aleatória.\n• Ao morrer, revive como Lazarus Risen com 1.4x Dano, +0.25 Vel. e Anemic — em Repentance, recupera a vida extra em TODO início de andar (e mantém +0.5 Dano permanente a cada morte!).\n• Tainted Lazarus: alterna automaticamente entre Lazarus (Vivo) e Dead Lazarus (1.5x Dano) a cada sala limpa + Flip no bolso.",
+                                                    "title":  "Personagem: Lazarus",
+                                                    "type":  "image",
+                                                    "content":  "lazarus.webp",
                                                     "color":  "cyan"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: ❤️❤️❤️ (3 Corações Vermelhos) + 1 Vida Extra por Andar!\n• Status: ⚔️ 3.50 Dano -\u003e 4.90 Dano (1.4x) ao reviver como Lazarus Risen | 👟 1.00 -\u003e 1.25 Vel. | 🍀 -1 Sorte | 💊 1 Pílula aleatória.\n• Passiva (Repentance): ao morrer revive mais forte (e ganha +0.5 Dano permanente por morte!), recuperando a vida extra em TODO início de andar!",
+                                                    "color":  "cyan"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: ❤️❤️❤️ (Vivo) / 💙💙 (Morto — inventários e vidas separados!)\n• Bolso (Ativo): 🔄 Flip (4 cargas em Repentance+!).\n• Mecânica Tainted: alterna automaticamente entre Lazarus Vivo e Lazarus Morto (1.5x Dano) após cada sala limpa. Use Flip diante de pedestais para resgatar o 2º item fantasma para a outra forma!",
+                                                    "color":  "purple"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
                                                     "type":  "text",
-                                                    "content":  "• Lazarus: tenha 4 ou mais Soul/Black Hearts ao mesmo tempo.\n• Tainted Lazarus: abra o armário secreto em Home jogando com Lazarus.",
+                                                    "content":  "• Lazarus: tenha 4 ou mais 💙 Soul Hearts / 🖤 Black Hearts ao mesmo tempo.\n• Tainted Lazarus: abra o armário secreto em Home jogando com Lazarus.",
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Vivo e Morto têm inventários e vidas separados! Use o ativo Flip (4 cargas em Repentance+) em frente aos pedestais para resgatar o 2º item fantasma para a forma oposta.",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Lazarus (Normal): Plan C (Greedier), Compound Fracture (Delirium), Empty Vessel (Hush), Pandora\u0027s Box (The Lamb), Bethany (Vencer Mom\u0027s Heart/It Lives no Hard sem morrer!).\n• Tainted Lazarus: Flip (Delirium!), Salvation (The Beast), Wooden Chest (Mega Satan), Soul of Lazarus (Boss Rush+Hush — vida extra!), Judgement? (Greedier!).",
                                                     "color":  "green"
@@ -1873,10 +1927,22 @@
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Personagem: Eden",
+                                                    "type":  "image",
+                                                    "content":  "eden.webp",
+                                                    "color":  "yellow"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• Eden: vida, atributos, 1 item ativo, 1 item passivo e trinket totalmente aleatórios (requer 1 Eden Token ganho ao matar Mom\u0027s Heart/It Lives/Greed).\n• Tainted Eden: começa com atributos e itens aleatórios, e CADA dano sofrido rerolla TODOS os seus itens e vida mantendo o pool de origem de cada item!",
-                                                    "color":  "cyan"
+                                                    "content":  "• Vida: 🎲 Aleatória (combinação sortida entre ❤️ Vermelhos e 💙 Soul Hearts!)\n• Status: 🎲 Totalmente Aleatórios (Dano, Tears, Velocidade e Sorte variam toda run)\n• Começa com: 1 item ativo aleatório + 1 passivo aleatório + trinket (exige gastar 1 Eden Token ganho ao matar Mom\u0027s Heart/Greed).",
+                                                    "color":  "yellow"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida \u0026 Status: 🎲 Totalmente Aleatórios no início!\n• Mecânica Tainted: CADA dano sofrido rerolla TODOS os seus itens e contêineres de vida mantendo o pool de origem de cada item!\n• Truque (Pool Lock): antes de pegar itens na Sala do Anjo/Diabo, evite itens de Treasure Room para todo dano futuro rerollar apenas dentro de Anjo/Diabo!",
+                                                    "color":  "yellow"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
@@ -1885,13 +1951,7 @@
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Truque clássico (D4 Bug/Pool Lock): antes de pegar itens na Sala do Anjo, Diabo ou Secreta, deixe um item ruim de Treasure Room fechado — se todos os seus itens vierem do pool de Anjo/Diabo, todo hit só rerolla em itens de Anjo/Diabo!",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Eden (Normal): Blank Card (Isaac!), Eden\u0027s Blessing (Hush — dá 1 item extra grátis na próxima run!), Eden\u0027s Soul (Delirium), Metronome (Greedier), Everything Jar (The Beast).\n• Tainted Eden: TMTRAINER (The Beast), Wild Card (Mega Satan!), Corrupted Data (Delirium), Soul of Eden (Boss Rush+Hush), The World? (Greedier), Nuh Uh! (4 chefes).",
                                                     "color":  "green"
@@ -1907,31 +1967,31 @@
                         "spoiler":  true,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Ícone do Personagem",
+                                                    "title":  "Personagem: The Lost",
                                                     "type":  "image",
                                                     "content":  "the_lost.webp",
                                                     "color":  "cyan"
                                                 },
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• The Lost: 0 Vida (morre em 1 hit após quebrar o escudo!) | Voo + Lágrimas Espectrais | 1.10 Vel. | Eternal D6 + Holy Mantle (após doar 879¢ na Greed Machine).\n• Tainted Lost: 0 Vida + SEM Holy Mantle recorrente! Começa com 1.3x Dano, Holy Card e passiva oculta que remove itens inúteis de HP/defesa e tem 20% de rerollar itens Quality 0–2 para melhores!",
-                                                    "color":  "cyan"
+                                                    "content":  "• Vida: 👻 0 Vida (morre em 1 hit após quebrar o escudo!)\n• Status: ⚔️ 3.50 Dano | 👟 1.10 Vel. | 🪽 Voo + Lágrimas Espectrais | 🍀 0 Sorte\n• Começa com: 🎲 Eternal D6 + 🛡️ Holy Mantle (após doar 879¢ na Greed Machine) + Pactos com o Diabo 100% GRÁTIS (escolha 1!).",
+                                                    "color":  "red"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: 👻 0 Vida + SEM Holy Mantle recorrente!\n• Status: ⚔️ 4.55 Dano (1.3x) | 🪽 Voo + Espectrais | 🃏 Começa com Holy Card.\n• Mecânica Tainted: passiva oculta remove itens inúteis de HP/defesa e tem 20% de chance de rerollar itens Quality 0–2 para melhores! Não pode pegar Dead Cat nem Holy Mantle (só Birthright e Soul of Lazarus dão vida extra!).",
+                                                    "color":  "red"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
                                                     "type":  "text",
-                                                    "content":  "• The Lost: em Repentance, morra dentro de uma Sala de Sacrifício (pisando nos espinhos) enquanto segura o trinket Missing Poster (desbloqueado vencendo The Lamb com Isaac).\n• Tainted Lost: abra o armário secreto em Home jogando com The Lost.",
+                                                    "content":  "• The Lost: em Repentance, morra dentro de uma Sala de Sacrifício (espinhos) segurando o trinket Missing Poster (desbloqueado vencendo The Lamb com Isaac).\n• Tainted Lost: abra o armário secreto em Home jogando com The Lost.",
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• O desafio supremo do jogo: não pode pegar Dead Cat, Holy Mantle nem vidas extras normais (exceto Birthright e Soul of Lazarus!). Pactos com o Diabo são 100% GRÁTIS (escolha apenas 1 item por sala do Diabo nos dois Lost!).",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• The Lost (Normal): Godhead (todas as 12 marcas no Hard!), The Mind (Satan), The Body (???), The Soul (The Lamb), The D100 (Boss Rush), Holy Card (Delirium), Lost Soul (Mother).\n• Tainted Lost: Sacred Orb (The Beast!), Haunted Chest (Mega Satan), Crystal Key (Mother!), Ghost Bombs (Delirium), Soul of the Lost (Boss Rush+Hush), The Fool? (Greedier!), Kid\u0027s Drawing (4 chefes).",
                                                     "color":  "green"
@@ -1947,10 +2007,22 @@
                         "spoiler":  false,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Personagem: Lilith",
+                                                    "type":  "image",
+                                                    "content":  "lilith.webp",
+                                                    "color":  "purple"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• Lilith: 1 Coração Vermelho + 2 Black Hearts | 3.50 Dano | 2 Sorte | Cega (não atira pelos olhos: usa Incubus + Box of Friends que dobra familiares na sala + Cambion Conception).\n• Tainted Lilith: 1 Vermelho + 2 Black Hearts | Dispara o feto Gello preso por cordão umbilical dando chicotadas de 3x Dano!",
-                                                    "color":  "cyan"
+                                                    "content":  "• Vida: ❤️ + 🖤🖤 (1 Coração Vermelho + 2 Corações Pretos)\n• Status: ⚔️ 3.50 Dano | 👟 1.00 Vel. | 🍀 0 Sorte (⚠️ Cega: não atira pelos olhos!)\n• Começa com: 😈 Incubus (100% do dano nela!) + 📦 Box of Friends (dobra familiares na sala!) + Cambion Conception.",
+                                                    "color":  "purple"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: ❤️ + 🖤🖤 (1 Coração Vermelho + 2 Corações Pretos)\n• Mecânica Tainted: dispara o feto Gello preso por cordão umbilical!\n• Golpe Duplo: tocar rápido no botão de tiro estica o Gello para dar chicotadas fortíssimas de 3x Dano (e bloquear alguns projéteis); segurar o tiro faz o feto atirar lágrimas contínuas.",
+                                                    "color":  "purple"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
@@ -1959,13 +2031,7 @@
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Tocar rapidamente no botão de tiro estica o Gello para dar um golpe chicoteado fortíssimo (3x Dano!) que também bloqueia alguns projéteis; segurar o tiro faz o feto atirar lágrimas contínuas.",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Lilith (Normal): Incubus (Hush!), C Section (The Beast!), Succubus (The Lamb!), Cambion Conception (???), Immaculate Conception (Boss Rush), Duality (Greedier), Rune Bag (Isaac).\n• Tainted Lilith: Twisted Pair (The Beast!), Gello (Delirium), Fool\u0027s Gold (Mega Satan), Soul of Lilith (Boss Rush+Hush!), The High Priestess? (Greedier).",
                                                     "color":  "green"
@@ -1981,25 +2047,31 @@
                         "spoiler":  true,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Personagem: Keeper",
+                                                    "type":  "image",
+                                                    "content":  "keeper.webp",
+                                                    "color":  "yellow"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• Keeper: 3 Coin Hearts (após derrotar Hush; começa com 2 antes) | Tiro Triplo (0.80 Fire Rate) | 4.20 Dano (1.2x) | 0.85 Vel. | -2 Sorte | Wooden Nickel (após matar Isaac) + Store Key (Satan).\n• Tainted Keeper: máx. 2 Coin Hearts! Tiro Quádruplo, todo inimigo morto solta moedas temporárias (somem em ~2.5s!) e TODAS as lojas vendem itens de Boss/Treasure/Anjo/Diabo!",
-                                                    "color":  "cyan"
+                                                    "content":  "• Vida: 🪙🪙 (2 Coin Hearts inicialmente — sobe para 🪙🪙🪙 3 Coin Hearts após matar Hush! Moedas curam!)\n• Status: ⚔️ 4.20 Dano (1.2x) com Tiro Triplo (0.80 Fire Rate) | 👟 0.85 Vel. | 🍀 -2 Sorte\n• Começa com: 💣 1 Bomba + Wooden Nickel (após matar Isaac) + Store Key (após Satan).",
+                                                    "color":  "yellow"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: 🪙🪙 (máx. 2 Coin Hearts! Moedas curam!)\n• Mecânica Tainted: Tiro Quádruplo! Todo inimigo abatido solta moedas temporárias que somem em ~2.5s — e quase TODAS as salas (Treasure, Boss, Anjo, Diabo e Lojas) passam a vender itens excelentes por 15¢–30¢!",
+                                                    "color":  "yellow"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
                                                     "type":  "text",
-                                                    "content":  "• Keeper: doe 1.000 moedas no total na Greed Donation Machine (no fim do Greed/Greedier Mode).\n• Tainted Keeper: abra o armário secreto em Home jogando com Keeper.",
+                                                    "content":  "• Keeper: doe 1.000 moedas no total na Greed Donation Machine (no final do Greed/Greedier Mode).\n• Tainted Keeper: abra o armário secreto em Home jogando com Keeper.",
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Cada inimigo abatido solta dinheiro rápido; quase todas as salas de item (Treasure, Boss, Anjo, Diabo) passam a COBRAR 15¢–30¢ em moedas, mas o dinheiro abundante compensa e cria runs riquíssimas!",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Keeper (Normal): Deep Pockets (??? — permite até 999¢!), Crooked Penny (Delirium), Keeper\u0027s Sack (Mother!), Keeper\u0027s Box (The Beast), Rib of Greed (Greed).\n• Tainted Keeper: Golden Penny (Mega Satan!), Keeper\u0027s Kin (Delirium), Strawman (The Beast), Soul of the Keeper (Boss Rush+Hush), The Hanged Man? (Greedier), Keeper\u0027s Bargain (4 chefes).",
                                                     "color":  "green"
@@ -2015,10 +2087,22 @@
                         "spoiler":  true,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Personagem: Apollyon",
+                                                    "type":  "image",
+                                                    "content":  "apollyon.webp",
+                                                    "color":  "gray"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• Apollyon: 2 Corações Vermelhos | 3.50 Dano | 1.00 Vel. | Começa com Void (4 cargas em Repentance+!).\n• Tainted Apollyon: 2 Corações Vermelhos | Começa com Abyss no bolso (devora pedestais em troca de gafanhotos ofensivos permanentes que atravessam obstáculos).",
+                                                    "content":  "• Vida: ❤️❤️ (2 Corações Vermelhos)\n• Status: ⚔️ 3.50 Dano | 💧 2.73 Lágrimas | 👟 1.00 Vel. | 🍀 0 Sorte\n• Começa com: 🕳️ Void (4 cargas em Repentance+! Absorve ativos para disparar todos juntos e devora passivos para virar atributos permanentes).",
                                                     "color":  "cyan"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: ❤️❤️ (2 Corações Vermelhos)\n• Bolso (Ativo): 🪰 Abyss (4 cargas).\n• Mecânica Tainted: devora pedestais em troca de gafanhotos ofensivos permanentes que atravessam obstáculos! Em Repentance+, os gafanhotos escalam dano com a Quality do item absorvido e ganham efeitos únicos (teleguiado, explosivo, venenoso, laser, etc.).",
+                                                    "color":  "purple"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
@@ -2027,13 +2111,7 @@
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Em Repentance+, os gafanhotos criados com Abyss escalam seu dano com a Quality do item consumido e ganham propriedades únicas (teleguiados, explosivos, venenosos, laser, etc.) conforme o item absorvido!",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Apollyon (Normal): Void (Delirium), Black Rune (Greedier!), Locust of Wrath/Famine/Pestilence/Death/Conquest, Lil Portal (Mother), Worm Friend (The Beast).\n• Tainted Apollyon: Echo Chamber (The Beast!), Abyss (Delirium), Rotten Beggar (Mega Satan), Soul of Apollyon (Boss Rush+Hush), The Tower? (Greedier).",
                                                     "color":  "green"
@@ -2049,31 +2127,31 @@
                         "spoiler":  true,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Ícone do Personagem",
+                                                    "title":  "Personagem: The Forgotten",
                                                     "type":  "image",
                                                     "content":  "the_forgotten.webp",
                                                     "color":  "gray"
                                                 },
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• The Forgotten: 2 Bone Hearts + 1 Soul Heart na Alma | 5.25 Dano (1.5x) | Clava corpo a corpo capaz de quebrar pedras (segurar tiro arremessa o osso) | Aperte Ctrl para alternar para The Soul (voo com corrente presa!).\n• Tainted Forgotten: controla apenas a Alma voadora (sem tiros); precisa pegar e arremessar a pilha de ossos imortal como projétil gigante!",
-                                                    "color":  "cyan"
+                                                    "content":  "• Vida: 🦴🦴 (2 Bone Hearts no Esqueleto) + 💙 (1 Soul Heart na Alma — aperte Ctrl para alternar!)\n• Status: ⚔️ 5.25 Dano (1.5x) | 👟 1.00 Vel. | 🍀 0 Sorte\n• Estilo: Clava de osso corpo a corpo (quebra pedras e rebate tiros; segurar arremessa) ou Soul voadora com corrente presa atirando lágrimas!",
+                                                    "color":  "gray"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: 🦴 Corpo de Osso 100% IMORTAL + 💙💙💙 (3 Soul Hearts apenas na Alma voadora!)\n• Mecânica Tainted: a Alma voadora não atira lágrimas — você precisa pegar a pilha de ossos e arremessá-la como projétil gigante! O corpo de osso bloqueia balas inimigas e entra DE GRAÇA em Curse Rooms!",
+                                                    "color":  "gray"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
                                                     "type":  "text",
-                                                    "content":  "• The Forgotten: 1) Mate o Boss do Basement I em \u003c 1 minuto; 2) Exploda o chão da sala inicial para pegar Broken Shovel; 3) Desvie dos pisões constantes da Mamãe até vencer a Boss Rush e montar Mom\u0027s Shovel; 4) Use a pá no túmulo do Dark Room!\n• Tainted Forgotten: abra o armário secreto em Home jogando com The Forgotten.",
+                                                    "content":  "• The Forgotten: 1) Mate o Boss do Basement I em \u003c 1 min; 2) Exploda o chão da sala inicial para pegar Broken Shovel; 3) Desvie dos pisões da Mamãe até vencer a Boss Rush e montar Mom\u0027s Shovel; 4) Cave o túmulo no Dark Room!\n• Tainted Forgotten: abra o armário secreto em Home jogando com The Forgotten.",
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• O corpo de osso é 100% imune a dano (bloqueia projéteis e entra de graça em Curse Rooms!) — toda a vida fica apenas nos Soul Hearts da Alma voadora.",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• The Forgotten (Normal): Book of the Dead (Delirium!), Brittle Bones (The Lamb), Hallowed Ground (Hush), Spirit Shackles (The Beast), Bone Spurs (Mother).\n• Tainted Forgotten: Golden Battery (Mega Satan), Decap Attack (Delirium), Isaac\u0027s Tomb (The Beast), Soul of the Forgotten (Boss Rush+Hush), Death? (Greedier).",
                                                     "color":  "green"
@@ -2089,10 +2167,22 @@
                         "spoiler":  true,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
+                                                    "title":  "Personagem: Bethany",
+                                                    "type":  "image",
+                                                    "content":  "bethany.webp",
+                                                    "color":  "blue"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
                                                     "type":  "text",
-                                                    "content":  "• Bethany: 3 Corações Vermelhos (Soul/Black Hearts viram cargas extras para ativos!) | 3.50 Dano | Começa com Book of Virtues (invoca Wisps orbitais ao usar ativos).\n• Tainted Bethany: 3 Soul Hearts (não ganha Corações Vermelhos: corações vermelhos viram cargas de sangue!) | Começa com Lemegeton no bolso.",
-                                                    "color":  "cyan"
+                                                    "content":  "• Vida: ❤️❤️❤️ (3 Corações Vermelhos — ⚠️ Soul/Black Hearts NÃO vão para sua barra de vida: viram cargas extras para o ativo!)\n• Status: ⚔️ 3.50 Dano | 👟 1.00 Vel. | 🍀 0 Sorte\n• Começa com: 📖 Book of Virtues (invoca Wisps orbitais protetores ao usar qualquer ativo!).",
+                                                    "color":  "blue"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: 💙💙💙 (3 Soul Hearts — ⚠️ ❤️ Corações Vermelhos NÃO curam: viram cargas de sangue para Lemegeton!)\n• Bolso (Ativo): 🕯️ Lemegeton.\n• Mecânica Tainted: cada uso cria um Wisp com o efeito REAL de um item passivo da piscina da sala! (Obs.: itens passivos normais pegos em pedestais dão apenas 75% de aumento de atributos nela.)",
+                                                    "color":  "blue"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
@@ -2101,13 +2191,7 @@
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Cada uso de Lemegeton gera um Wisp que concede temporariamente o efeito REAL de um item passivo da piscina da sala! (⚠️ Itens passivos normais pegos em pedestais rendem apenas 75% de aumento de atributos nela.)",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Bethany (Normal): Revelation (Mother!), Star of Bethlehem (Delirium!), Book of Virtues (Isaac), Blessed Penny (???), Urn of Souls (Satan), Jar of Wisps (The Beast).\n• Tainted Bethany: Lemegeton (Delirium!), Confessional (Mega Satan!), Vengeful Spirit (The Beast), Soul of Bethany (Boss Rush+Hush), The Hierophant? (Greedier).",
                                                     "color":  "green"
@@ -2123,10 +2207,22 @@
                         "spoiler":  true,
                         "additional_data":  [
                                                 {
-                                                    "title":  "Atributos Iniciais \u0026 Itens",
-                                                    "type":  "text",
-                                                    "content":  "• Jacob \u0026 Esau: 2 personagens simultâneos! Jacob (3 Vermelhos, 2.75 Dano, mais Tears/Sorte) e Esau (1 Vermelho + 1 Soul, 3.75 Dano, mais largo). Podem pegar AMBOS os pedestais de rotas alternativas (Downpour/Mines) andando alinhados!\n• Tainted Jacob: 3 Corações Vermelhos | Anima Sola no bolso (acorrenta Dark Esau e solta para ele investir atropelando chefes!).",
+                                                    "title":  "Personagem: Jacob \u0026 Esau",
+                                                    "type":  "image",
+                                                    "content":  "jacob_and_esau.webp",
                                                     "color":  "cyan"
+                                                },
+                                                {
+                                                    "title":  "Ficha do Personagem (Normal)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: Jacob (❤️❤️❤️ 3 Vermelhos) + Esau (❤️ 1 Vermelho + 💙 1 Soul) — ambos controlados juntos (se um morrer, acaba a run!)\n• Status: Jacob (⚔️ 2.75 Dano, +Tears/🍀 +1 Sorte) | Esau (⚔️ 3.75 Dano, 🍀 -1 Sorte).\n• Vantagem Única: caminhem alinhados na Treasure Room de rotas alternativas (Downpour/Mines) para pegar OS DOIS pedestais!",
+                                                    "color":  "cyan"
+                                                },
+                                                {
+                                                    "title":  "Ficha -- Forma Tainted (Lado B)",
+                                                    "type":  "text",
+                                                    "content":  "• Vida: ❤️❤️❤️ (3 Corações Vermelhos)\n• Bolso (Ativo): ⛓️ Anima Sola (acorrenta Dark Esau e libera ele para investir atropelando chefes!).\n• Mecânica Tainted: perseguido por Dark Esau imortal — se encostar, vira The Lost sem escudo pelo andar; mas em Repentance Dark Esau não morre para inimigos e o dash dele ignora armadura derretendo chefes!",
+                                                    "color":  "red"
                                                 },
                                                 {
                                                     "title":  "Como Desbloquear (Normal \u0026 Tainted)",
@@ -2135,13 +2231,7 @@
                                                     "color":  "yellow"
                                                 },
                                                 {
-                                                    "title":  "Forma Tainted (Mecânica)",
-                                                    "type":  "text",
-                                                    "content":  "• Se Dark Esau encostar em você, você vira The Lost sem escudo pelo resto do andar! Porém em Repentance Dark Esau não morre mais para inimigos e seu dash ignora armadura causando dano gigantesco em chefes!",
-                                                    "color":  "purple"
-                                                },
-                                                {
-                                                    "title":  "Principais Itens Desbloqueados (Completion Marks)",
+                                                    "title":  "Principais Itens Desbloqueados (Marcas de Conclusão)",
                                                     "type":  "text",
                                                     "content":  "• Jacob \u0026 Esau (Normal): Rock Bottom (Boss Rush!), Birthright (???), Damocles (The Lamb!), The Stairway (Isaac!), Red Stew (Satan!), Genesis (Greedier!), Magic Skin (Mother!), Vanishing Twin (Hush).\n• Tainted Jacob: Golden Trinket (Mega Satan!), Anima Sola (Delirium), Esau Jr. (The Beast), Soul of Jacob \u0026 Esau (Boss Rush+Hush), The Sun and the Moon (Greedier).",
                                                     "color":  "green"
@@ -2159,13 +2249,13 @@
                                                 {
                                                     "title":  "Desafios (Challenges) Imperdíveis",
                                                     "type":  "text",
-                                                    "content":  "• #2 High Brow ➔ Runa Jera (duplica baús e pickups).\n• #6 Solar System ➔ Runa Perthro (reroll estilo D6).\n• #9 Demo Man ➔ Chaos Card (mata quase qualquer chefe em 1 hit!).\n• #17 Waka Waka ➔ Death\u0027s Touch (foices gigantes perfurantes +1.5 Dano!).\n• #18 The Host ➔ Technology .5 | #19 The Family Man ➔ Epic Fetus.\n• #23 Blue Bomber ➔ Golden Bombs.\n• #32 Aprils Fool ➔ Magdalene começa com pílula Full Health (fácil de farmar Sacrifício no Andar 1!).\n• #37 Bloody Mary ➔ Sigil of Baphomet (melhor trinket defensivo).\n• #39 Isaac\u0027s Awakening ➔ Spirit Sword!",
+                                                    "content":  "• #2 High Brow -\u003e Runa Jera (duplica baús e pickups).\n• #6 Solar System -\u003e Runa Perthro (reroll estilo D6).\n• #9 Demo Man -\u003e Chaos Card (mata quase qualquer chefe em 1 hit!).\n• #17 Waka Waka -\u003e Death\u0027s Touch (foices gigantes perfurantes +1.5 Dano!).\n• #18 The Host -\u003e Technology .5 | #19 The Family Man -\u003e Epic Fetus.\n• #23 Blue Bomber -\u003e Golden Bombs.\n• #32 Aprils Fool -\u003e Magdalene começa com pílula Full Health (fácil de farmar Sacrifício no Andar 1!).\n• #37 Bloody Mary -\u003e Sigil of Baphomet (melhor trinket defensivo).\n• #39 Isaac\u0027s Awakening -\u003e Spirit Sword!",
                                                     "color":  "yellow"
                                                 },
                                                 {
                                                     "title":  "Top Marcas de Conclusão para Buscar Cedo",
                                                     "type":  "text",
-                                                    "content":  "• 1. ??? ➔ Isaac (libera The D6 no Isaac!).\n• 2. Azazel ➔ Greed Mode (libera Lilith) -\u003e Lilith ➔ Hush (Incubus) \u0026 The Beast (C Section!).\n• 3. Isaac ➔ The Lamb (Missing Poster para The Lost).\n• 4. Jacob \u0026 Esau ➔ Boss Rush (Rock Bottom), Isaac (The Stairway), ??? (Birthright) e The Lamb (Damocles).\n• 5. Tainted Isaac ➔ The Beast (Glitched Crown) \u0026 Delirium (Spindown Dice).",
+                                                    "content":  "• 1. ??? -\u003e Isaac (libera The D6 no Isaac!).\n• 2. Azazel -\u003e Greed Mode (libera Lilith) -\u003e Lilith -\u003e Hush (Incubus) \u0026 The Beast (C Section!).\n• 3. Isaac -\u003e The Lamb (Missing Poster para The Lost).\n• 4. Jacob \u0026 Esau -\u003e Boss Rush (Rock Bottom), Isaac (The Stairway), ??? (Birthright) e The Lamb (Damocles).\n• 5. Tainted Isaac -\u003e The Beast (Glitched Crown) \u0026 Delirium (Spindown Dice).",
                                                     "color":  "green"
                                                 },
                                                 {
