@@ -54,16 +54,16 @@ function Get-WebpDimensions([byte[]]$bytes) {
 
 function Get-ImagePixelLimit([string]$category, [string]$cardTitle) {
   if ($cardTitle -match 'Mapa Completo|Mapa Geral|Mapa Mundial|Mapa-M\u00FAndi') {
-    return @{ tier = 'Mapa Grande/Completo'; limit = 1600 }
+    return @{ tier = 'Mapa Grande/Completo'; limit = 1600; maxBytes = 204800 }
   }
   if ($category -match 'map|mission|area|location' -or $cardTitle -match 'Mapa|\u00C1rea|Area|Local|Miss\u00E3o|Missao') {
-    return @{ tier = 'Mapa de Area / Local'; limit = 800 }
+    return @{ tier = 'Mapa de Area / Local'; limit = 800; maxBytes = 122880 }
   }
   $forceItem = ($cardTitle -match '^[\u00CDI]cone\s+d[oa]\s+(Item|Arma|Magia|Feiti\u00E7o|Amuleto|Habilidade|Consum\u00EDvel|Ferramenta|Bloco|Encantamento)|^(Arma|Item|Equipamento)\b')
   if (-not $forceItem -and ($category -match 'boss|char|npc|class|transform|esper|hunt|swordsman|archer|merchant|expanded|route' -or $cardTitle -match 'Personagem|Personagens|Chefe|Boss|Classe|Visual|NPC|Transforma\u00E7\u00E3o|Ve\u00EDculo|Horda|Inimigo')) {
-    return @{ tier = 'Personagem / Chefe / Veiculo'; limit = 512 }
+    return @{ tier = 'Personagem / Chefe / Veiculo'; limit = 512; maxBytes = 87040 }
   }
-  return @{ tier = 'Item / Arma / Habilidade'; limit = 256 }
+  return @{ tier = 'Item / Arma / Habilidade'; limit = 256; maxBytes = 46080 }
 }
 
 $manifestById = @{}
@@ -262,6 +262,11 @@ foreach ($gid in $targets) {
                       $cap = Get-ImagePixelLimit ([string]$e.category) ([string]$card.title)
                       if ($maxDim -gt $cap.limit) {
                         Add-Err "games/$gid.json entry id=$eid image '$fn' ($($dims.w)x$($dims.h) px) exceeds $($cap.tier) pixel limit ($($cap.limit)px)"
+                      }
+                      if ($bytes.Length -gt $cap.maxBytes) {
+                        $kb = [math]::Round($bytes.Length / 1024, 1)
+                        $maxKb = [math]::Round($cap.maxBytes / 1024, 0)
+                        Add-Err "games/$gid.json entry id=$eid image '$fn' (${kb} KB) exceeds $($cap.tier) anti-bloat cap (${maxKb} KB) - re-encode with lossy WebP (cwebp -q 75 -alpha_q 85 -m 6 or -q 78 -sharp_yuv for maps)"
                       }
                     }
                     $imgCount++

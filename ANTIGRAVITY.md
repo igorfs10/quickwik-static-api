@@ -57,11 +57,12 @@ Sempre que o usuário pedir para **criar um novo guia de jogo**, **adicionar ou 
      3. No campo `"updated_at"` global na raiz de `games_manifest.json`.
 3. **Caminhos Seguros e Limites de Resolução (Pixels) das Imagens (`"type": "image"`)**:
    - O campo `"content"` de uma imagem deve conter **apenas o nome do arquivo** (ex.: `"mapa_1f.webp"`), sem barras (`/` ou `\`) e sem `..`. O arquivo deve estar salvo em `games/images/<game_id>/<nome_arquivo>`.
-   - **Limites máximos em pixels (`max(largura, altura)`, medidos em pixels e não em peso KB)**:
-     - **Itens, Armas, Amuletos, Magias, Habilidades, Blocos & Colecionáveis**: **`<= 256 px`**
-     - **Personagens, Classes, Chefes, NPCs, Transformações & Veículos**: **`<= 512 px`**
-     - **Mapas de Área / Andares Simples & Fotos de Missão/Local**: **`<= 800 px`**
-     - **Mapas Grandes e Completos** (exigem zoom detalhado e devem conter `Mapa Completo`, `Mapa Geral`, `Mapa Mundial` ou `Mapa-Múndi` no título do card): **`<= 1600 px`** (ideal `<= 1280 px`)
+   - **Limites máximos em pixels (`max(largura, altura)`) e teto anti-bloat por camada**:
+     - **Itens, Armas, Amuletos, Magias, Habilidades, Blocos & Colecionáveis**: **`<= 256 px`** | **`<= 45 KB`**
+     - **Personagens, Classes, Chefes, NPCs, Transformações & Veículos**: **`<= 512 px`** | **`<= 85 KB`**
+     - **Mapas de Área / Andares Simples & Fotos de Missão/Local**: **`<= 800 px`** | **`<= 120 KB`**
+     - **Mapas Grandes e Completos** (exigem zoom detalhado e devem conter `Mapa Completo`, `Mapa Geral`, `Mapa Mundial` ou `Mapa-Múndi` no título do card): **`<= 1600 px`** (ideal `<= 1280 px`) | **`<= 200 KB`**
+   - **Compressão WebP obrigatória**: sempre comprima imagens `> 4 KB` usando WebP com perdas de alta compressão (**`cwebp -q 75 -alpha_q 85 -m 6 -mt`** para fotos, personagens, chefes, veículos, armas e ícones sombreados; **`-q 78 -m 6 -sharp_yuv`** ou **`-lossless -z 9`** — o que ficar menor — para mapas e pixel art `<= 4 KB`). **Nunca** salve fotos ou artes sombreadas em `VP8L` puro se isso inflar o peso em relação ao WebP lossy.
 4. **Execução 1 a 1, Commit Local e Push Manual**:
    - Ao criar ou refinar múltiplos jogos, processe **1 jogo por vez** (pesquisa, download/verificação de imagens `.webp` oficiais do jogo quando aplicável, escrita de `games/<game_id>.json`, sincronização de `games_manifest.json` e validação completa).
    - Após validar cada jogo, faça **1 `git commit` local atômico** contendo apenas os arquivos daquele jogo (`games/<game_id>.json`, `games/images/<game_id>/` e `games_manifest.json`) com mensagem descritiva (ex.: `feat(<game_id>): ...` ou `refine(<game_id>): ...`).
