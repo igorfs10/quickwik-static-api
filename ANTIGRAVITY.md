@@ -55,8 +55,13 @@ Sempre que o usuário pedir para **criar um novo guia de jogo**, **adicionar ou 
      1. Na raiz de `games/<game_id>.json`;
      2. Na entrada correspondente do jogo dentro de `games_manifest.json`;
      3. No campo `"updated_at"` global na raiz de `games_manifest.json`.
-3. **Caminhos Seguros de Imagens (`"type": "image"`)**:
+3. **Caminhos Seguros e Limites de Resolução (Pixels) das Imagens (`"type": "image"`)**:
    - O campo `"content"` de uma imagem deve conter **apenas o nome do arquivo** (ex.: `"mapa_1f.webp"`), sem barras (`/` ou `\`) e sem `..`. O arquivo deve estar salvo em `games/images/<game_id>/<nome_arquivo>`.
+   - **Limites máximos em pixels (`max(largura, altura)`, medidos em pixels e não em peso KB)**:
+     - **Itens, Armas, Amuletos, Magias, Habilidades, Blocos & Colecionáveis**: **`<= 256 px`**
+     - **Personagens, Classes, Chefes, NPCs, Transformações & Veículos**: **`<= 512 px`**
+     - **Mapas de Área / Andares Simples & Fotos de Missão/Local**: **`<= 800 px`**
+     - **Mapas Grandes e Completos** (exigem zoom detalhado e devem conter `Mapa Completo`, `Mapa Geral`, `Mapa Mundial` ou `Mapa-Múndi` no título do card): **`<= 1600 px`** (ideal `<= 1280 px`)
 4. **Execução 1 a 1, Commit Local e Push Manual**:
    - Ao criar ou refinar múltiplos jogos, processe **1 jogo por vez** (pesquisa, download/verificação de imagens `.webp` oficiais do jogo quando aplicável, escrita de `games/<game_id>.json`, sincronização de `games_manifest.json` e validação completa).
    - Após validar cada jogo, faça **1 `git commit` local atômico** contendo apenas os arquivos daquele jogo (`games/<game_id>.json`, `games/images/<game_id>/` e `games_manifest.json`) com mensagem descritiva (ex.: `feat(<game_id>): ...` ou `refine(<game_id>): ...`).

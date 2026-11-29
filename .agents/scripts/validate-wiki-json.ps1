@@ -32,6 +32,40 @@ $validTypes = @('text', 'image', 'youtube', 'video', 'yt')
 $validColors = @('cyan', 'blue', 'gray', 'yellow', 'orange', 'green', 'red', 'purple', 'pink')
 $forbiddenGlossary = '\b(API|JSON|Manifesto|Payload|Schema|(?<!Weapons\s)Cache|PID|Bin' + [char]0x00E1 + 'rio)\b'
 
+function Get-WebpDimensions([byte[]]$bytes) {
+  if ($bytes.Length -lt 30) { return $null }
+  $chunk = [System.Text.Encoding]::ASCII.GetString($bytes, 12, 4)
+  if ($chunk -eq 'VP8X') {
+    $w = 1 + ([int]$bytes[24] -bor ([int]$bytes[25] -shl 8) -bor ([int]$bytes[26] -shl 16))
+    $h = 1 + ([int]$bytes[27] -bor ([int]$bytes[28] -shl 8) -bor ([int]$bytes[29] -shl 16))
+    return @{ w = $w; h = $h }
+  } elseif ($chunk -eq 'VP8 ') {
+    $w = (([int]$bytes[26] -bor ([int]$bytes[27] -shl 8)) -band 0x3FFF)
+    $h = (([int]$bytes[28] -bor ([int]$bytes[29] -shl 8)) -band 0x3FFF)
+    return @{ w = $w; h = $h }
+  } elseif ($chunk -eq 'VP8L') {
+    $bits = [BitConverter]::ToUInt32($bytes, 21)
+    $w = 1 + ($bits -band 0x3FFF)
+    $h = 1 + (($bits -shr 14) -band 0x3FFF)
+    return @{ w = $w; h = $h }
+  }
+  return $null
+}
+
+function Get-ImagePixelLimit([string]$category, [string]$cardTitle) {
+  if ($cardTitle -match 'Mapa Completo|Mapa Geral|Mapa Mundial|Mapa-M\u00FAndi') {
+    return @{ tier = 'Mapa Grande/Completo'; limit = 1600 }
+  }
+  if ($category -match 'map|mission|area|location' -or $cardTitle -match 'Mapa|\u00C1rea|Area|Local|Miss\u00E3o|Missao') {
+    return @{ tier = 'Mapa de Area / Local'; limit = 800 }
+  }
+  $forceItem = ($cardTitle -match '^[\u00CDI]cone\s+d[oa]\s+(Item|Arma|Magia|Feiti\u00E7o|Amuleto|Habilidade|Consum\u00EDvel|Ferramenta|Bloco|Encantamento)|^(Arma|Item|Equipamento)\b')
+  if (-not $forceItem -and ($category -match 'boss|char|npc|class|transform|esper|hunt|swordsman|archer|merchant|expanded|route' -or $cardTitle -match 'Personagem|Personagens|Chefe|Boss|Classe|Visual|NPC|Transforma\u00E7\u00E3o|Ve\u00EDculo|Horda|Inimigo')) {
+    return @{ tier = 'Personagem / Chefe / Veiculo'; limit = 512 }
+  }
+  return @{ tier = 'Item / Arma / Habilidade'; limit = 256 }
+}
+
 $manifestById = @{}
 
 if ($null -ne $manifest) {
@@ -220,6 +254,16 @@ foreach ($gid in $targets) {
                   if ($h1 -ne 'RIFF' -or $h2 -ne 'WEBP') {
                     Add-Err "games/$gid.json entry id=$eid image '$fn' has invalid WEBP header ($h1/$h2)"
                   } else {
+                    $dims = Get-WebpDimensions $bytes
+                    if ($null -eq $dims -or $dims.w -le 0 -or $dims.h -le 0) {
+                      Add-Err "games/$gid.json entry id=$eid image '$fn' could not parse WebP pixel dimensions"
+                    } else {
+                      $maxDim = [math]::Max($dims.w, $dims.h)
+                      $cap = Get-ImagePixelLimit ([string]$e.category) ([string]$card.title)
+                      if ($maxDim -gt $cap.limit) {
+                        Add-Err "games/$gid.json entry id=$eid image '$fn' ($($dims.w)x$($dims.h) px) exceeds $($cap.tier) pixel limit ($($cap.limit)px)"
+                      }
+                    }
                     $imgCount++
                   }
                 }

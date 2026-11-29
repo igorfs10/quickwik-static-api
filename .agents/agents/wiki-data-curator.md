@@ -150,7 +150,11 @@ Sempre que o usuário pedir para criar um novo jogo, adicionar categorias/itens 
 - **`entries[].additional_data`**:
   - **`type`**:
     - `"text"`: texto formatado (suporta `\n` e bullet points `•`). Renderiza com botão **`📋 Copiar`** no QuickWik.
-    - `"image"`: `"content"` deve conter **apenas o nome do arquivo** (ex.: `"poison.webp"`), **sem caminhos (`/` ou `\`) nem `..`**. O arquivo deve residir em `games/images/<game_id>/<nome_arquivo>`. Renderiza com miniatura e botão **`🔍 Visualizar`** (janela flutuante com Pan & Zoom de 25% a 800%).
+    - `"image"`: `"content"` deve conter **apenas o nome do arquivo** (ex.: `"poison.webp"`), **sem caminhos (`/` ou `\`) nem `..`**. O arquivo deve residir em `games/images/<game_id>/<nome_arquivo>`. Renderiza com miniatura e botão **`🔍 Visualizar`** (janela flutuante com Pan & Zoom de 25% a 800%). Sempre respeite os **limites máximos em pixels (`max(largura, altura)`)**:
+      - Itens, Armas, Amuletos, Magias, Habilidades, Blocos e Colecionáveis: **`<= 256 px`**.
+      - Personagens, Classes, Chefes, NPCs, Transformações e Veículos: **`<= 512 px`** (use `Personagem`, `Chefe`, `Classe` ou `Veículo` no `title` do card quando estiver fora de categoria dedicada).
+      - Mapas de Área / Andares Pequenos e Fotos de Missão/Local: **`<= 800 px`**.
+      - Mapas Grandes e Completos (apenas para mapas inteiros que exigem Pan & Zoom detalhado — inclua **`(Mapa Completo)`** ou **`Mapa Geral`** no `title` do card): **`<= 1600 px`** (ideal `<= 1280 px`).
     - `"youtube"` (aliases aceitos: `"video"`, `"yt"`): `"content"` deve ser a URL válida do vídeo no YouTube (`https://www.youtube.com/watch?v=<11_CHARS>` ou `https://youtu.be/<11_CHARS>`). O QuickWik baixa a thumbnail oficial automaticamente e exibe os botões **`▶ Assistir em PiP`** (mini-player flutuante Always-on-Top) e **`🌐 Abrir no Navegador`**.
   - **`color` (Semântica Visual no Overlay)**:
     - `"cyan"` ou `"blue"`: Descrição principal, resumo do troféu, itens/magias de cura ou purificação.

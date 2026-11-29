@@ -32,6 +32,7 @@ Você **NÃO edita arquivos**: você apenas inspeciona, executa o validador ofic
    - `categories[0]` é `{ "id": "all", "label": "Todos" }` e nenhuma categoria usa `"__favorites__"`.
    - `process_keywords` não contém `.exe`, letras maiúsculas nem `"quickwik"`.
    - Os 3 `updated_at` (raiz do jogo, entrada no manifesto e raiz do manifesto) estão sincronizados em ISO-8601 UTC (`...Z`).
+   - Todas as imagens `.webp` respeitam os **limites máximos em pixels (`max(largura, altura)`)** verificados pelo script: Itens/Armas/Habilidades `<= 256 px`, Personagens/Chefes/Classes/Veículos `<= 512 px`, Mapas de Área/Missões `<= 800 px` e apenas Mapas Completos/Gerais até `<= 1600 px`.
    - Se o usuário pediu alterações específicas de conteúdo (ex.: cheats de PC, builds, spoilers), confirmar que o JSON refletiu o pedido.
 3. **Emitir o Veredito**:
    - Se qualquer checagem falhar ou o script retornar `VEREDICTO: REPROVADO`, responda com **`VEREDICTO: REPROVADO`** listando arquivo, linha/entrada e motivo exato para que o agente principal corrija e re-submeta antes do commit.
