@@ -40,7 +40,7 @@ Sempre que o usuário pedir para **criar um novo guia de jogo**, **adicionar ou 
    - Segue rigorosamente o schema JSON esperado pelo cliente Rust do QuickWik (`GamesManifest` e `GameJsonData`).
 2. **Aplique a skill `quickwik-glossary`** (`.agents/skills/quickwik-glossary/SKILL.md`):
    - Mantém toda a redação dos guias em **Português Brasileiro (PT-BR)** natural, direto e escaneável (com bullet points `• `, subtítulos telegráficos e cores semânticas padronizadas nos cards de `additional_data`).
-   - Use apenas setas/operadores ASCII (`->`, `<=`, `>=`, `[1]..[6]`) e emojis padrão — **nunca** `➔`, `→`, `⚀..⚅`, `≤`, `≥` ou `☆` (evita quadrados `□` no QuickWik em Slint).
+   - Use apenas setas/operadores ASCII (`->`, `<=`, `>=`) e emojis padrão — **nunca** `➔`, `→`, `≤`, `≥` ou `☆` (evita quadrados `□` no QuickWik em Slint; faces `⚀..⚅` são permitidas).
 
 3. **Passe obrigatoriamente pelo validador `wiki-json-validator`** (`.agents/agents/wiki-json-validator.md` + `.agents/rules/mandatory-json-validation.md`):
    - Antes de qualquer `git commit` envolvendo `games/*.json` ou `games_manifest.json`, execute `.agents/scripts/validate-wiki-json.ps1` via subagente `wiki-json-validator` e garanta `VEREDICTO: APROVADO`.
@@ -51,7 +51,8 @@ Sempre que o usuário pedir para **criar um novo guia de jogo**, **adicionar ou 
 
 1. **Estabilidade de IDs (`entries[].id`)**:
    - **NUNCA** altere, remova ou reaproveite o `id` numérico de uma entrada existente ao atualizar um jogo. O aplicativo QuickWik salva os **Favoritos**, **Itens Ocultos**, **Cards Fixados** e **Imagens Fixadas** do jogador vinculados a esse `id`. Novas entradas devem sempre receber um novo `id` sequencial.
-2. **Sincronização de Timestamps (`updated_at`)**:
+2. **Sincronização de Timestamps (`updated_at`) & Ordem Alfabética do Manifesto**:
+   - Mantenha a lista `"games"` de `games_manifest.json` sempre ordenada alfabeticamente por `"title"` (A–Z).
    - Sempre que criar ou editar `games/<game_id>.json`, atualize o campo `"updated_at"` (formato ISO-8601 UTC terminado em `Z`, ex.: `"2026-11-24T19:00:00Z"`) em **3 lugares**:
      1. Na raiz de `games/<game_id>.json`;
      2. Na entrada correspondente do jogo dentro de `games_manifest.json`;

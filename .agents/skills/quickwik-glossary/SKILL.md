@@ -53,4 +53,4 @@ O usuário final do QuickWik é um **gamer consultando um overlay rápido no mei
 3. **Formatação Escaneável e Compatibilidade Slint/Rust (Zero "Quadrados" / Tofu)**:
    - Prefira listas com `• ` separadas por `\n` em vez de parágrafos longos.
    - Coloque senhas, códigos de cofre ou sequências de botões em um card próprio e enxuto para que o botão **`📋 Copiar`** do QuickWik copie apenas o texto útil ao jogador.
-   - **Símbolos proibidos (viram quadrados `□` no Slint)**: NUNCA use setas Unicode (`➔`, `→`, `➜`, `➤`), faces de dado Unicode (`⚀`..`⚅`), `≤` / `≥` nem estrelas vazadas/dingbats (`☆`). Use sempre ASCII seguro (**`->`**, **`<=`**, **`>=`**, **`[1]`..`[6]`**) e emojis padrão do Windows (ex.: `❤️`, `💙`, `🖤`, `🤍`, `🪙`, `🎲`, `⭐`).
+   - **Símbolos proibidos (viram quadrados `□` no Slint)**: NUNCA use setas Unicode (`➔`, `→`, `➜`, `➤`), `≤` / `≥` nem estrelas vazadas/dingbats (`☆`). Use sempre ASCII seguro (**`->`**, **`<=`**, **`>=`**) e emojis padrão do Windows (ex.: `❤️`, `💙`, `🖤`, `🤍`, `🪙`, `🎲`, `⭐`; faces `⚀..⚅` são permitidas).

@@ -55,7 +55,7 @@ Sempre que o usuário pedir para criar um novo jogo, adicionar categorias/itens 
 4. **Redação Focada em In-Game Overlay & Compatibilidade Slint**:
    - O jogador consulta o QuickWik no meio da partida (`Alt+F12`). Portanto, evite textos vagos ou prolixos.
    - Use **tópicos diretos (`• `)**, valores exatos (porcentagens, custos, coordenadas/regiões, nomes de NPCs), alertas visuais (`⚠️` para itens/troféus perdíveis ou imunidades) e mantenha os nomes em **Inglês + Português** no `title` quando a comunidade usar ambos (ex.: `"Golden Seed (Semente Dourada)"`).
-   - **Proibido símbolos incompatíveis com Slint/Rust**: NUNCA use setas Unicode (`➔`, `→`, `➜`, `➤`), dados Unicode (`⚀`..`⚅`), `≤`/`≥` nem `☆` (renderizam como quadrado `□` no app). Use sempre ASCII **`->`**, **`<=`**, **`>=`**, **`[1]`..`[6]`** e emojis padrão (`❤️`, `💙`, `🖤`, `🤍`, `🪙`, `🎲`, `⭐`).
+   - **Proibido símbolos incompatíveis com Slint/Rust**: NUNCA use setas Unicode (`➔`, `→`, `➜`, `➤`), `≤`/`≥` nem `☆` (renderizam como quadrado `□` no app). Use sempre ASCII **`->`**, **`<=`**, **`>=`** e emojis padrão (`❤️`, `💙`, `🖤`, `🤍`, `🪙`, `🎲`, `⭐`; faces `⚀..⚅` são permitidas).
 
 ---
 
@@ -187,6 +187,7 @@ Toda vez que você **criar** um novo `games/<game_id>.json` ou **atualizar** qua
        "updated_at": "<MESMO_TIMESTAMP_ISO_DO_JOGO>"
      }
      ```
+   - **Ordem Alfabética Obrigatória**: mantenha o array `"games"` em `games_manifest.json` sempre ordenado alfabeticamente por `"title"` (A–Z, sem diferenciar maiúsculas/minúsculas).
    - Atualize também o campo `"updated_at"` global na raiz de `games_manifest.json` para esse novo timestamp (é assim que `is_remote_newer` no QuickWik detecta que há atualização disponível no catálogo!).
 
 ---
