@@ -2,7 +2,7 @@
     "id":  "gta_san_andreas",
     "title":  "GTA: San Andreas (PC)",
     "icon":  "🌴",
-    "updated_at":  "2026-11-27T20:00:00Z",
+    "updated_at":  "2026-11-29T04:30:00Z",
     "sources":  [
                     {
                         "name":  "GTA Wiki (Fandom) — Grand Theft Auto: San Andreas",
@@ -262,7 +262,7 @@
                         "additional_data":  [
                                                 {
                                                     "type":  "image",
-                                                    "title":  "Carl Johnson (CJ)",
+                                                    "title":  "Personagem: Carl Johnson (CJ)",
                                                     "content":  "cj_carl_johnson.webp",
                                                     "color":  "cyan"
                                                 },
@@ -318,7 +318,7 @@
                         "additional_data":  [
                                                 {
                                                     "type":  "image",
-                                                    "title":  "Hydra no Telhado do Sweet (100%)",
+                                                    "title":  "Veículo: Hydra no Telhado do Sweet (100%)",
                                                     "content":  "hydra_jet.webp",
                                                     "color":  "green"
                                                 },
@@ -352,7 +352,7 @@
                         "additional_data":  [
                                                 {
                                                     "type":  "image",
-                                                    "title":  "Grove Street Families",
+                                                    "title":  "Personagens: Grove Street Families",
                                                     "content":  "grove_street.webp",
                                                     "color":  "green"
                                                 },
@@ -402,7 +402,7 @@
                         "additional_data":  [
                                                 {
                                                     "type":  "image",
-                                                    "title":  "Hunter (Melhor Veículo para Vigilante)",
+                                                    "title":  "Veículo: Hunter (Melhor para Vigilante)",
                                                     "content":  "hunter_heli.webp",
                                                     "color":  "yellow"
                                                 },
@@ -668,7 +668,7 @@
                         "additional_data":  [
                                                 {
                                                     "type":  "image",
-                                                    "title":  "NRG-500 (Moto Mais Rápida)",
+                                                    "title":  "Veículo: NRG-500 (Moto Mais Rápida)",
                                                     "content":  "nrg_500.webp",
                                                     "color":  "purple"
                                                 },
