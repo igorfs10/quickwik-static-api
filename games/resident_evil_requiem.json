@@ -2,7 +2,7 @@
     "id":  "resident_evil_requiem",
     "title":  "Resident Evil Requiem",
     "icon":  "🧟",
-    "updated_at":  "2026-11-29T05:00:00Z",
+    "updated_at":  "2026-11-29T19:40:00Z",
     "sources":  [
                     {
                         "name":  "Evil Resource — Resident Evil Requiem Weaponry Database",
@@ -1333,7 +1333,7 @@
                     {
                         "id":  360,
                         "title":  "Alligator Snapper (Pistola DSO — Leon)",
-                        "subtitle":  "🔫 Leon • Pistola inicial DSO • Dano: 120 → 220 • Poder 6/10",
+                        "subtitle":  "🔫 Leon • Pistola inicial DSO • Dano: 120 -\u003e 220 • Poder 6/10",
                         "category":  "weapons",
                         "spoiler":  false,
                         "additional_data":  [
@@ -1346,7 +1346,7 @@
                                                 {
                                                     "type":  "text",
                                                     "title":  "Atributos da Arma",
-                                                    "content":  "• Usuário: Leon S. Kennedy (Exclusiva)\n• Classe / Munição: Pistola semiautomática DSO (Munição de Pistola)\n• Dano Base: 120 → 150 → 180 → 220 (versão comparativa inicial ~88)\n• Poder / Cadência: Poder 6 / 10 | Cadência 7 / 10\n• Melhorias: Potência, Estabilidade e carregador estendido (+3 até +9 balas; Nv. 3 após 25 Mr. Raccoons)",
+                                                    "content":  "• Usuário: Leon S. Kennedy (Exclusiva)\n• Classe / Munição: Pistola semiautomática DSO (Munição de Pistola)\n• Dano Base: 120 -\u003e 150 -\u003e 180 -\u003e 220 (versão comparativa inicial ~88)\n• Poder / Cadência: Poder 6 / 10 | Cadência 7 / 10\n• Melhorias: Potência, Estabilidade e carregador estendido (+3 até +9 balas; Nv. 3 após 25 Mr. Raccoons)",
                                                     "color":  "cyan"
                                                 },
                                                 {
@@ -1386,7 +1386,7 @@
                                                 {
                                                     "type":  "text",
                                                     "title":  "Atributos da Arma",
-                                                    "content":  "• Usuário: Leon S. Kennedy (Exclusiva)\n• Classe / Munição: Pistola tática com supressor integrado (Munição de Pistola)\n• Dano Base Comparativo: 100 por projétil (Poder: 1.5 → até 2.7 na oficina)\n• Cadência / Precisão: Cadência até 3.7 (Aluminium Trigger) | Precisão até 4.0 (Dot Sight)\n• Capacidade: 10 → até 20 munições (High-Capacity Mag)\n• Melhorias: Add-on Suppressor + / ☆, Aluminium Trigger, High-Capacity Mag e Dot Sight",
+                                                    "content":  "• Usuário: Leon S. Kennedy (Exclusiva)\n• Classe / Munição: Pistola tática com supressor integrado (Munição de Pistola)\n• Dano Base Comparativo: 100 por projétil (Poder: 1.5 -\u003e até 2.7 na oficina)\n• Cadência / Precisão: Cadência até 3.7 (Aluminium Trigger) | Precisão até 4.0 (Dot Sight)\n• Capacidade: 10 -\u003e até 20 munições (High-Capacity Mag)\n• Melhorias: Add-on Suppressor + / ⭐, Aluminium Trigger, High-Capacity Mag e Dot Sight",
                                                     "color":  "cyan"
                                                 },
                                                 {

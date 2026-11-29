@@ -2,7 +2,7 @@
     "id":  "elden_ring",
     "title":  "Elden Ring",
     "icon":  "💍",
-    "updated_at":  "2026-11-29T05:00:00Z",
+    "updated_at":  "2026-11-29T19:40:00Z",
     "sources":  [
                     {
                         "name":  "Fextralife — Elden Ring \u0026 Shadow of the Erdtree Wiki",
@@ -824,7 +824,7 @@
                                                 {
                                                     "title":  "Onde Encontrar",
                                                     "type":  "text",
-                                                    "content":  "• Fire Knight\u0027s Greatsword (22 STR, 18 DEX, 12 FTH — Pedras Comuns): drop (~4%) dos Cavaleiros de Fogo que empunham a espada grande em Shadow Keep. Melhor farm: Graça Storehouse, First Floor → desça o elevador às suas costas e mate o Fire Knight logo na porta!\n• Euporia (16 STR, 16 DEX, 24 FTH — Pedras Sombrias): oculta em Enir-Ilim; da Graça Spiral Rise, suba as escadas até os conjuradores, pule nas plataformas quebradas abaixo da sacada oeste e siga descendo pelos arcos secretos de volta às torres altas de Belurat.",
+                                                    "content":  "• Fire Knight\u0027s Greatsword (22 STR, 18 DEX, 12 FTH — Pedras Comuns): drop (~4%) dos Cavaleiros de Fogo que empunham a espada grande em Shadow Keep. Melhor farm: Graça Storehouse, First Floor -\u003e desça o elevador às suas costas e mate o Fire Knight logo na porta!\n• Euporia (16 STR, 16 DEX, 24 FTH — Pedras Sombrias): oculta em Enir-Ilim; da Graça Spiral Rise, suba as escadas até os conjuradores, pule nas plataformas quebradas abaixo da sacada oeste e siga descendo pelos arcos secretos de volta às torres altas de Belurat.",
                                                     "color":  "yellow"
                                                 },
                                                 {
@@ -994,7 +994,7 @@
                                                 {
                                                     "title":  "Comparativo Exato de Números",
                                                     "type":  "text",
-                                                    "content":  "• Rotten Winged Sword Insignia: concede +6% → +8% → +13% de ataque nos 3 estágios (NÃO acumula com a Winged Sword Insignia comum).\n• Millicent\u0027s Prosthesis: concede +5 de Destreza fixo + bônus sucessivo de +4% → +6% → +11% nos 3 estágios (ACUMULA com Winged Sword Insignia ou Rotten Winged Sword Insignia!).",
+                                                    "content":  "• Rotten Winged Sword Insignia: concede +6% -\u003e +8% -\u003e +13% de ataque nos 3 estágios (NÃO acumula com a Winged Sword Insignia comum).\n• Millicent\u0027s Prosthesis: concede +5 de Destreza fixo + bônus sucessivo de +4% -\u003e +6% -\u003e +11% nos 3 estágios (ACUMULA com Winged Sword Insignia ou Rotten Winged Sword Insignia!).",
                                                     "color":  "gray"
                                                 },
                                                 {
@@ -1394,13 +1394,13 @@
                                                 {
                                                     "title":  "Regra de Categorias de Buff (Como Não Sobrescrever!)",
                                                     "type":  "text",
-                                                    "content":  "Elden Ring só permite 1 buff ativo de cada categoria por vez (usar dois da mesma categoria apaga o anterior!):\n• 1. Buff de AURA — Golden Vow: encantamento (25 FTH, baú/cadáver na Corpse-Stench Shack em Mt. Gelmir) dá +15% Dano Global e +10% Defesa por 80s! (Versão Cinza da Guerra em uma adaga leve pesa quase zero e dá +11,5% ATK / +7,5% DEF por 45s sem gastar Fé!).\n• 2. Buff de CORPO (escolha UM conforme a luta):\n  - Ofensivo: Flame, Grant Me Strength (15 FTH, atrás de Fort Gael em Caelid) → +20% de Dano Físico E +20% de Dano de Fogo por 30s!\n  - Defensivo Físico: Boiled Crab (comprado de Boggart por 600 runas → -20% dano físico por 60s!) ou Black Flame\u0027s Protection (30 FTH → -35% dano físico por 70s).\n  - Defensivo Sagrado: Lord\u0027s Divine Fortification (27 FTH → -60% dano sagrado por 70s).\n• 3. Buff de ARMA (ex.: Bloodflame Blade / Cragblade) + 4. Elixir Magnífico + 5. Grande Runa = TODOS acumulam multiplicativamente!",
+                                                    "content":  "Elden Ring só permite 1 buff ativo de cada categoria por vez (usar dois da mesma categoria apaga o anterior!):\n• 1. Buff de AURA — Golden Vow: encantamento (25 FTH, baú/cadáver na Corpse-Stench Shack em Mt. Gelmir) dá +15% Dano Global e +10% Defesa por 80s! (Versão Cinza da Guerra em uma adaga leve pesa quase zero e dá +11,5% ATK / +7,5% DEF por 45s sem gastar Fé!).\n• 2. Buff de CORPO (escolha UM conforme a luta):\n  - Ofensivo: Flame, Grant Me Strength (15 FTH, atrás de Fort Gael em Caelid) -\u003e +20% de Dano Físico E +20% de Dano de Fogo por 30s!\n  - Defensivo Físico: Boiled Crab (comprado de Boggart por 600 runas -\u003e -20% dano físico por 60s!) ou Black Flame\u0027s Protection (30 FTH -\u003e -35% dano físico por 70s).\n  - Defensivo Sagrado: Lord\u0027s Divine Fortification (27 FTH -\u003e -60% dano sagrado por 70s).\n• 3. Buff de ARMA (ex.: Bloodflame Blade / Cragblade) + 4. Elixir Magnífico + 5. Grande Runa = TODOS acumulam multiplicativamente!",
                                                     "color":  "gray"
                                                 },
                                                 {
                                                     "title":  "Ordem Correta Antes da Névoa do Chefe",
                                                     "type":  "text",
-                                                    "content":  "• Sempre conjurar do buff MAIS LONGO para o MAIS CURTO: 1º Elixir Magnífico (3 min) → 2º Golden Vow (80s) → 3º Buff de Arma (60s) → 4º Flame, Grant Me Strength ou Boiled Crab (30–60s) → atravesse a névoa!",
+                                                    "content":  "• Sempre conjurar do buff MAIS LONGO para o MAIS CURTO: 1º Elixir Magnífico (3 min) -\u003e 2º Golden Vow (80s) -\u003e 3º Buff de Arma (60s) -\u003e 4º Flame, Grant Me Strength ou Boiled Crab (30–60s) -\u003e atravesse a névoa!",
                                                     "color":  "green"
                                                 }
                                             ],
@@ -1536,7 +1536,7 @@
                                                 {
                                                     "title":  "Tática de Cancelamento e Esquiva",
                                                     "type":  "text",
-                                                    "content":  "• Cancelamento no Ar: no exato segundo em que Malenia saltar e pairar para a Waterfowl Dance, trave a mira e arremesse 1 único Freezing Pot! O estalo instantâneo de Frostbite derruba ela de cara no chão e cancela o golpe inteiro (funciona até 2 vezes antes da resistência dela subir)!\n• Esquiva Manual sem Pote: 1ª rajada → corra em linha reta para trás e pule no último instante; 2ª rajada → role PARA DENTRO atravessando ela; 3ª rajada → destrave a mira ou ande para frente e depois para trás!",
+                                                    "content":  "• Cancelamento no Ar: no exato segundo em que Malenia saltar e pairar para a Waterfowl Dance, trave a mira e arremesse 1 único Freezing Pot! O estalo instantâneo de Frostbite derruba ela de cara no chão e cancela o golpe inteiro (funciona até 2 vezes antes da resistência dela subir)!\n• Esquiva Manual sem Pote: 1ª rajada -\u003e corra em linha reta para trás e pule no último instante; 2ª rajada -\u003e role PARA DENTRO atravessando ela; 3ª rajada -\u003e destrave a mira ou ande para frente e depois para trás!",
                                                     "color":  "green"
                                                 }
                                             ],

@@ -1,8 +1,8 @@
 {
     "id":  "gta_san_andreas",
-    "title":  "GTA: San Andreas (PC)",
+    "title":  "GTA: San Andreas",
     "icon":  "🌴",
-    "updated_at":  "2026-11-29T05:00:00Z",
+    "updated_at":  "2026-11-29T19:40:00Z",
     "sources":  [
                     {
                         "name":  "GTA Wiki (Fandom) — Grand Theft Auto: San Andreas",
@@ -374,7 +374,7 @@
                     {
                         "id":  13,
                         "title":  "Roteiro de Progressão \u0026 Desbloqueio das Cidades (Atos)",
-                        "subtitle":  "🗺️ Los Santos ➔ Badlands ➔ San Fierro ➔ Deserto ➔ Las Venturas ➔ Final",
+                        "subtitle":  "🗺️ Los Santos -\u003e Badlands -\u003e San Fierro -\u003e Deserto -\u003e Las Venturas -\u003e Final",
                         "category":  "progression",
                         "spoiler":  true,
                         "additional_data":  [
